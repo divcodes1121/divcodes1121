@@ -1,0 +1,11 @@
+{
+  "type": "normal",
+  "fileName": "profile-divos.svg",
+  "backgroundColor": "#12110F",
+  "foregroundColor": "#EAE4D6",
+  "strongColor": "#FF5F1F",
+  "weakColor": "#6B665C",
+  "radarColor": "#FF5F1F",
+  "growingAnimation": true,
+  "contribColors": ["#1B1A17", "#5A2E1A", "#9A4019", "#D9521C", "#FF5F1F"]
+}

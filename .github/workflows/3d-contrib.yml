@@ -25,6 +25,9 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
+          # divos v5 palette: charcoal, cream, signal orange — writes
+          # profile-3d-contrib/profile-divos.svg
+          SETTING_JSON: .github/3d-settings.json
 
       - name: Commit generated SVGs
         run: |
