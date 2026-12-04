@@ -21,33 +21,33 @@
     </style>
   </defs>
 
-  <rect x="1" y="1" width="878" height="402" rx="14" fill="#0D1117" stroke="#21262D" stroke-width="1.5"/>
-  <rect x="1" y="1" width="878" height="40" rx="14" fill="#161B22"/>
-  <rect x="1" y="27" width="878" height="14" fill="#161B22"/>
-  <circle cx="28" cy="21" r="5.5" fill="#30363D"/>
-  <circle cx="48" cy="21" r="5.5" fill="#30363D"/>
-  <circle cx="68" cy="21" r="5.5" fill="#00D9FF" opacity="0.8"/>
-  <text x="440" y="25" text-anchor="middle" class="mono" fill="#7D8590" letter-spacing="2">divyanshu@divos: ~ — some commands are undocumented</text>
-  <rect x="1" y="41" width="878" height="1" fill="#21262D"/>
+  <rect x="1" y="1" width="878" height="402" rx="14" fill="#12110F" stroke="#2B2925" stroke-width="1.5"/>
+  <rect x="1" y="1" width="878" height="40" rx="14" fill="#1B1A17"/>
+  <rect x="1" y="27" width="878" height="14" fill="#1B1A17"/>
+  <circle cx="28" cy="21" r="5.5" fill="#3B3833"/>
+  <circle cx="48" cy="21" r="5.5" fill="#3B3833"/>
+  <circle cx="68" cy="21" r="5.5" fill="#FF5F1F"/>
+  <text x="440" y="25" text-anchor="middle" class="mono" fill="#8A8478" letter-spacing="2">divyanshu@divos: ~ — some commands are undocumented</text>
+  <rect x="1" y="41" width="878" height="1" fill="#2B2925"/>
 
   <g class="mono">
-    <text class="ln c1" x="32" y="72"><tspan fill="#00D9FF">❯</tspan><tspan fill="#E6EDF3" dx="8">help</tspan></text>
-    <text class="ln o1a" x="32" y="96" fill="#A1A1AA">about · projects · skills · resume · contact · github</text>
-    <text class="ln o1b" x="32" y="118" fill="#7D8590">...plus a few undocumented ones. try your luck.</text>
+    <text class="ln c1" x="32" y="72"><tspan fill="#FF5F1F">❯</tspan><tspan fill="#EAE4D6" dx="8">help</tspan></text>
+    <text class="ln o1a" x="32" y="96" fill="#B3AD9F">about · deckkies · projects · status · contact · github</text>
+    <text class="ln o1b" x="32" y="118" fill="#8A8478">...plus a few undocumented ones. try your luck.</text>
 
-    <text class="ln c2" x="32" y="152"><tspan fill="#00D9FF">❯</tspan><tspan fill="#E6EDF3" dx="8">sudo become_10x_engineer</tspan></text>
-    <text class="ln o2a" x="32" y="176" fill="#A1A1AA">[sudo] password for divyanshu: ••••••••</text>
-    <text class="ln o2b" x="32" y="198"><tspan fill="#F85149">access denied.</tspan><tspan fill="#7D8590" dx="8">nice try ;)</tspan></text>
+    <text class="ln c2" x="32" y="152"><tspan fill="#FF5F1F">❯</tspan><tspan fill="#EAE4D6" dx="8">sudo become_10x_engineer</tspan></text>
+    <text class="ln o2a" x="32" y="176" fill="#B3AD9F">[sudo] password for divyanshu: ••••••••</text>
+    <text class="ln o2b" x="32" y="198"><tspan fill="#FF5F1F">access denied.</tspan><tspan fill="#8A8478" dx="8">nice try ;)</tspan></text>
 
-    <text class="ln c3" x="32" y="232"><tspan fill="#00D9FF">❯</tspan><tspan fill="#E6EDF3" dx="8">coffee</tspan></text>
-    <text class="ln o3" x="32" y="256"><tspan fill="#A1A1AA">brewing</tspan><tspan fill="#8A2BE2" dx="8">██████████</tspan><tspan fill="#A1A1AA" dx="8">done — motivation restored.</tspan></text>
+    <text class="ln c3" x="32" y="232"><tspan fill="#FF5F1F">❯</tspan><tspan fill="#EAE4D6" dx="8">coffee</tspan></text>
+    <text class="ln o3" x="32" y="256"><tspan fill="#B3AD9F">brewing</tspan><tspan fill="#FF5F1F" dx="8">██████████</tspan><tspan fill="#B3AD9F" dx="8">done — motivation restored.</tspan></text>
 
-    <text class="ln c4" x="32" y="290"><tspan fill="#00D9FF">❯</tspan><tspan fill="#E6EDF3" dx="8">42</tspan></text>
-    <text class="ln o4" x="32" y="314" fill="#A1A1AA">correct answer. now find the question.</text>
+    <text class="ln c4" x="32" y="290"><tspan fill="#FF5F1F">❯</tspan><tspan fill="#EAE4D6" dx="8">whoami</tspan></text>
+    <text class="ln o4" x="32" y="314" fill="#B3AD9F">ai/ml engineer @ tcs · founder, deckkies.com · hyderabad</text>
 
-    <text class="ln c5" x="32" y="348"><tspan fill="#00D9FF">❯</tspan><tspan fill="#E6EDF3" dx="8">secret</tspan></text>
-    <text class="ln o5" x="32" y="372"><tspan fill="#00D9FF">achievement unlocked</tspan><tspan fill="#A1A1AA" dx="8">— "you looked deeper."</tspan></text>
+    <text class="ln c5" x="32" y="348"><tspan fill="#FF5F1F">❯</tspan><tspan fill="#EAE4D6" dx="8">secret</tspan></text>
+    <text class="ln o5" x="32" y="372"><tspan fill="#EAE4D6">achievement unlocked</tspan><tspan fill="#B3AD9F" dx="8">— "you looked deeper."</tspan></text>
 
-    <text class="ln c6" x="32" y="396"><tspan fill="#00D9FF">❯</tspan><tspan class="caret" fill="#E6EDF3" dx="8">▊</tspan></text>
+    <text class="ln c6" x="32" y="396"><tspan fill="#FF5F1F">❯</tspan><tspan class="caret" fill="#EAE4D6" dx="8">▊</tspan></text>
   </g>
 </svg>

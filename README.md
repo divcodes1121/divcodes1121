@@ -1,19 +1,21 @@
 <!-- ═════════════════════════════════════════════════════════════════
-     divos v4.1 — seven moments, one world
+     divos v5.0 — charcoal, cream, one signal orange
      designed & built by hand · github.com/divcodes1121
      ═════════════════════════════════════════════════════════════════ -->
 
-<img src="https://raw.githubusercontent.com/divcodes1121/divcodes1121/main/assets/hero.svg" width="100%" alt="Divyanshu Singh — AI & Backend Engineer"/>
+<img src="https://raw.githubusercontent.com/divcodes1121/divcodes1121/main/assets/hero.svg" width="100%" alt="Divyanshu Singh — AI/ML engineer at TCS, founder of Deckkies"/>
 
 <div align="center">
 
 <br/>
 
-<a href="#projects"><img src="https://img.shields.io/badge/VIEW%20WORK-8A2BE2?style=for-the-badge&labelColor=0D1117" alt="View work"/></a>
+<a href="#projects"><img src="https://img.shields.io/badge/VIEW%20WORK-FF5F1F?style=for-the-badge&labelColor=12110F" alt="View work"/></a>
 &nbsp;&nbsp;
-<a href="https://www.linkedin.com/in/divyanshu-singh1121/"><img src="https://img.shields.io/badge/RESUME%20%2F%20LINKEDIN-161B22?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn"/></a>
+<a href="https://deckkies.com"><img src="https://img.shields.io/badge/DECKKIES.COM-1B1A17?style=for-the-badge" alt="Deckkies"/></a>
 &nbsp;&nbsp;
-<a href="#contact"><img src="https://img.shields.io/badge/CONTACT-00D9FF?style=for-the-badge&labelColor=0D1117" alt="Contact"/></a>
+<a href="https://www.linkedin.com/in/divyanshu-singh1121/"><img src="https://img.shields.io/badge/LINKEDIN-1B1A17?style=for-the-badge&logo=linkedin&logoColor=EAE4D6" alt="LinkedIn"/></a>
+&nbsp;&nbsp;
+<a href="#contact"><img src="https://img.shields.io/badge/CONTACT-EAE4D6?style=for-the-badge" alt="Contact"/></a>
 
 </div>
 
@@ -43,11 +45,35 @@
 
 ## The World
 
-<img src="https://raw.githubusercontent.com/divcodes1121/divcodes1121/main/assets/rpg.svg" width="100%" alt="pixel overworld — lab, library, mine, rocket, shop"/>
+<img src="https://raw.githubusercontent.com/divcodes1121/divcodes1121/main/assets/rpg.svg" width="100%" alt="pixel overworld — arena, lab, library, mine, rocket, shop"/>
 
 <div align="center">
 
-<samp>[&nbsp;<a href="#lab">enter lab</a>&nbsp;]&nbsp;&nbsp;[&nbsp;<a href="#analytics">open library</a>&nbsp;]&nbsp;&nbsp;[&nbsp;<a href="#stack">descend mine</a>&nbsp;]&nbsp;&nbsp;[&nbsp;<a href="#projects">board rocket</a>&nbsp;]&nbsp;&nbsp;[&nbsp;<a href="#contact">visit shop</a>&nbsp;]</samp>
+<samp>[&nbsp;<a href="#arena">enter arena</a>&nbsp;]&nbsp;&nbsp;[&nbsp;<a href="#lab">enter lab</a>&nbsp;]&nbsp;&nbsp;[&nbsp;<a href="#analytics">open library</a>&nbsp;]&nbsp;&nbsp;[&nbsp;<a href="#stack">descend mine</a>&nbsp;]&nbsp;&nbsp;[&nbsp;<a href="#projects">board rocket</a>&nbsp;]&nbsp;&nbsp;[&nbsp;<a href="#contact">visit shop</a>&nbsp;]</samp>
+
+</div>
+
+<br/>
+
+<img src="https://raw.githubusercontent.com/divcodes1121/divcodes1121/main/assets/divider.svg" width="100%" alt=""/>
+
+<br/>
+
+<a name="arena"></a>
+
+<samp>01 · the arena</samp>
+
+## The Venture
+
+**[Deckkies](https://deckkies.com)** is a scouting and match-planning tool for competitive Clash Royale duels. I founded it and built it. It reads a player's stored battles and predicts which deck they'll bring next, then picks your answer from the cards you have left. The predictions are scored on real matchup evidence, not on a rating.
+
+<br/>
+
+<a href="https://deckkies.com"><img src="https://raw.githubusercontent.com/divcodes1121/divcodes1121/main/assets/deckkies.svg" width="100%" alt="Deckkies — scouting report, Coach Assist prediction, Deck Wizard recommendation"/></a>
+
+<div align="center">
+
+<samp>coach assist · deck wizard · deck counter · scouting pdfs · coach duel&nbsp;&nbsp;—&nbsp;&nbsp;<a href="https://deckkies.com">open deckkies.com ↗</a></samp>
 
 </div>
 
@@ -59,17 +85,13 @@
 
 <a name="lab"></a>
 
-<samp>01 · laboratory</samp>
+<samp>02 · laboratory</samp>
 
 ## The Core
 
-Five disciplines feeding one loop. The environment moves; the work stays deliberate.
+AI/ML engineer at TCS by day. In the rest of my time I build products and ship them.
 
 <br/>
-
-<img src="https://raw.githubusercontent.com/divcodes1121/divcodes1121/main/assets/core.svg" width="100%" alt="ai core — python, machine learning, backend, cloud, systems"/>
-
-<br/><br/>
 
 <img src="https://raw.githubusercontent.com/divcodes1121/divcodes1121/main/assets/os.svg" width="100%" alt="system monitor and system info"/>
 
@@ -85,53 +107,65 @@ Five disciplines feeding one loop. The environment moves; the work stays deliber
 
 <a name="projects"></a>
 
-<samp>02 · launch pad</samp>
+<samp>03 · launch pad</samp>
 
-## Featured Systems
+## Shipped Systems
 
-The flagship first — drawn as a blueprint, because that's how it was built.
+The biggest pipeline first, drawn as a blueprint because that's how it was planned.
 
 <br/>
 
-<img src="https://raw.githubusercontent.com/divcodes1121/divcodes1121/main/assets/blueprint.svg" width="100%" alt="blueprint — automated video engine architecture"/>
+<img src="https://raw.githubusercontent.com/divcodes1121/divcodes1121/main/assets/blueprint.svg" width="100%" alt="blueprint — CR AI Workflow: recordings to edited YouTube Shorts and long-form, plus a reels studio"/>
 
 <div align="center">
 
-<a href="https://github.com/divcodes1121/Automation_Workflow"><img src="https://img.shields.io/badge/open%20blueprint%20source%20→-161B22?style=for-the-badge&logo=github&logoColor=white" alt="source"/></a>
+<samp>python · opencv · ffmpeg · youtube data api&nbsp;&nbsp;—&nbsp;&nbsp;<a href="https://github.com/divcodes1121/Automation_Workflow">source ↗</a></samp>
+
+</div>
+
+<br/><br/>
+
+<a href="https://spotify-visualizer-coral.vercel.app/?demo&play=0"><img src="https://raw.githubusercontent.com/divcodes1121/divcodes1121/main/assets/aura.svg" width="100%" alt="Aura — a visual Spotify player with edge lights and word-by-word synced lyrics"/></a>
+
+<div align="center">
+
+<samp>node · vanilla js · spotify web api · lrclib&nbsp;&nbsp;—&nbsp;&nbsp;<a href="https://spotify-visualizer-coral.vercel.app/?demo&play=0">try the demo ↗</a>&nbsp;·&nbsp;<a href="https://github.com/divcodes1121/Spotify_Visualizer">source ↗</a></samp>
+
+</div>
+
+<br/><br/>
+
+<p>
+<a href="https://github.com/divcodes1121/PeriodTracker"><img src="https://raw.githubusercontent.com/divcodes1121/divcodes1121/main/assets/mensia.svg" width="49%" alt="Mensia — local-first cycle care app"/></a>
+<a href="https://servicehealthmonitoring.vercel.app"><img src="https://raw.githubusercontent.com/divcodes1121/divcodes1121/main/assets/health.svg" width="49%" alt="Service Health — a morning dashboard that flags the service getting worse"/></a>
+</p>
+
+<div align="center">
+
+<samp>mensia: <a href="https://github.com/divcodes1121/PeriodTracker">source ↗</a>&nbsp;&nbsp;·&nbsp;&nbsp;service health: <a href="https://servicehealthmonitoring.vercel.app">live ↗</a>&nbsp;<a href="https://github.com/divcodes1121/Service-Health-Monitoring">source ↗</a></samp>
 
 </div>
 
 <br/>
 
-### LLM Ticket Triage
+### The earlier builds
 
-**An inbox that reads, prioritizes, and routes itself.** Language-model pipeline for support-ticket classification — intent, sentiment, priority, destination queue.
-
+**LLM Ticket Triage:** an inbox that reads, prioritizes and routes itself. A language-model pipeline that classifies support tickets by intent, sentiment and priority, then picks the destination queue.<br/>
 <samp>javascript · node · llm apis · mongodb&nbsp;&nbsp;—&nbsp;&nbsp;<a href="https://github.com/divcodes1121/LLM-Powered-AI-Support-Ticket-Management-System">source ↗</a></samp>
 
-<br/>
-
-### Ethereum Deposit Tracker
-
-**Monitoring with receipts.** Chain scraper feeding MongoDB and Telegram alerts, instrumented with Prometheus and Grafana — because "it works" and "I can see it working" are different claims.
-
+**Ethereum Deposit Tracker:** monitoring with receipts. A chain scraper feeding MongoDB and Telegram alerts, instrumented with Prometheus and Grafana.<br/>
 <samp>typescript · mongodb · prometheus · grafana · docker&nbsp;&nbsp;—&nbsp;&nbsp;<a href="https://github.com/divcodes1121/Eth-deposit-tracker">source ↗</a></samp>
 
-<br/>
-
-### Metro Booking System
-
-**Concurrency you can sit on.** Spring Boot reservations with seat-lock semantics, schedules, and e-ticket delivery under simultaneous load.
-
+**Metro Booking System:** Spring Boot reservations with seat locking, schedules and e-ticket delivery under simultaneous load.<br/>
 <samp>java · spring boot · mysql&nbsp;&nbsp;—&nbsp;&nbsp;<a href="https://github.com/divcodes1121/Metro-Ticket-Booking-System">source ↗</a></samp>
 
-<br/><br/>
+<br/>
 
-<img src="https://raw.githubusercontent.com/divcodes1121/divcodes1121/main/assets/radar.svg" width="100%" alt="repository radar — six contacts on scope"/>
+<img src="https://raw.githubusercontent.com/divcodes1121/divcodes1121/main/assets/radar.svg" width="100%" alt="repository radar — six more contacts on scope"/>
 
 <div align="center">
 
-<samp><a href="https://github.com/divcodes1121?tab=repositories">24 more beyond range ↗</a></samp>
+<samp><a href="https://github.com/divcodes1121?tab=repositories">25 more beyond range ↗</a></samp>
 
 </div>
 
@@ -141,9 +175,27 @@ The flagship first — drawn as a blueprint, because that's how it was built.
 
 <br/>
 
+<a name="status"></a>
+
+<samp>04 · ground control</samp>
+
+## Is It Up?
+
+Every night a GitHub Action sends one request to each live product and records whether it answered. The strip fills in one night at a time.
+
+<br/>
+
+<img src="https://raw.githubusercontent.com/divcodes1121/divcodes1121/main/assets/generated/status.svg" width="100%" alt="ground control — live status of deckkies.com, service health and aura, probed nightly"/>
+
+<br/>
+
+<img src="https://raw.githubusercontent.com/divcodes1121/divcodes1121/main/assets/divider.svg" width="100%" alt=""/>
+
+<br/>
+
 <a name="stack"></a>
 
-<samp>03 · the mine</samp>
+<samp>05 · the mine</samp>
 
 ## Tools of the Trade
 
@@ -155,7 +207,7 @@ The flagship first — drawn as a blueprint, because that's how it was built.
 
 <br/><br/>
 
-<img src="https://skillicons.dev/icons?i=python,java,cpp,cs,typescript,javascript,kotlin,bash&theme=dark" alt="languages"/>
+<img src="https://skillicons.dev/icons?i=python,typescript,javascript,java,kotlin,cs,cpp,bash&theme=dark" alt="languages"/>
 
 <br/><br/>
 
@@ -163,23 +215,23 @@ The flagship first — drawn as a blueprint, because that's how it was built.
 
 <br/><br/>
 
-<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn,opencv&theme=dark" alt="ai and ml"/>&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=spring,django,flask,nodejs,fastapi&theme=dark" alt="backend"/>
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv&theme=dark" alt="ai and ml"/>&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=nodejs,fastapi,flask,django,spring&theme=dark" alt="backend"/>
 
 <br/><br/>
 
-<samp>persistence</samp>&nbsp;&nbsp;&nbsp;&nbsp;<samp>infrastructure</samp>
+<samp>apps</samp>&nbsp;&nbsp;&nbsp;&nbsp;<samp>persistence</samp>
 
 <br/><br/>
 
-<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis&theme=dark" alt="databases"/>&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=aws,azure,docker,kubernetes,nginx&theme=dark" alt="cloud and devops"/>
+<img src="https://skillicons.dev/icons?i=react,expo,dotnet&theme=dark" alt="apps"/>&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis&theme=dark" alt="databases"/>
 
 <br/><br/>
 
-<samp>daily drivers</samp>
+<samp>infrastructure</samp>&nbsp;&nbsp;&nbsp;&nbsp;<samp>daily drivers</samp>
 
 <br/><br/>
 
-<img src="https://skillicons.dev/icons?i=git,linux,vscode,idea,postman,figma&theme=dark" alt="tools"/>
+<img src="https://skillicons.dev/icons?i=vercel,aws,azure,docker,kubernetes&theme=dark" alt="cloud and devops"/>&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=git,linux,vscode,postman,figma&theme=dark" alt="tools"/>
 
 </div>
 
@@ -191,11 +243,11 @@ The flagship first — drawn as a blueprint, because that's how it was built.
 
 <a name="analytics"></a>
 
-<samp>04 · the library</samp>
+<samp>06 · the library</samp>
 
 ## Records &amp; Ledgers
 
-Every archive keeps an index card. This one stamps itself.
+Every archive keeps an index card. This one updates itself.
 
 <br/>
 
@@ -205,37 +257,29 @@ Every archive keeps an index card. This one stamps itself.
 
 <div align="center">
 
-<samp>live registers — regenerated nightly from real telemetry</samp>
+<samp>live registers, regenerated nightly from real data</samp>
 
 </div>
 
 <br/>
 
-<img src="https://raw.githubusercontent.com/divcodes1121/divcodes1121/main/assets/generated/station.svg" width="100%" alt="command deck — streak fuel core, yearly contributions, 14-day thrusters, repo planet"/>
+<img src="https://raw.githubusercontent.com/divcodes1121/divcodes1121/main/assets/generated/station.svg" width="100%" alt="command deck — streak, yearly contributions, last 14 days, repositories"/>
 
 <br/><br/>
 
-<img src="https://raw.githubusercontent.com/divcodes1121/divcodes1121/main/assets/generated/cargo.svg" width="100%" alt="cargo hold — languages as ore blocks in a hotbar, by volume mined"/>
-
-<br/>
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=divcodes1121&hide_border=true&bg_color=0D1117&color=7D8590&line=8A2BE2&point=00D9FF&area=true&area_color=8A2BE2&title_color=E6EDF3&custom_title=contribution%20frequency%20—%20last%2012%20months" width="97%" alt="activity graph"/>
+<img src="https://raw.githubusercontent.com/divcodes1121/divcodes1121/main/assets/generated/pulse.svg" width="100%" alt="contribution pulse — weekly contributions over the past year"/>
 
 <br/><br/>
 
-</div>
+<img src="https://raw.githubusercontent.com/divcodes1121/divcodes1121/main/assets/generated/cargo.svg" width="100%" alt="cargo hold — languages as ore blocks, by volume"/>
 
-<img src="https://raw.githubusercontent.com/divcodes1121/divcodes1121/main/assets/generated/forge.svg" width="100%" alt="the forge — leetcode problems by difficulty, hammered nightly"/>
+<br/><br/>
+
+<img src="https://raw.githubusercontent.com/divcodes1121/divcodes1121/main/assets/generated/forge.svg" width="100%" alt="the forge — leetcode problems by difficulty"/>
 
 <div align="center">
 
 <samp><a href="https://leetcode.com/u/Div_Codes1121/">inspect the forge on leetcode ↗</a></samp>
-
-<br/><br/>
-
-<samp>one year of commits, rendered three ways</samp>
 
 <br/><br/>
 
@@ -247,15 +291,7 @@ Every archive keeps an index card. This one stamps itself.
 
 <br/><br/>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/divcodes1121/divcodes1121/output/pacman-contribution-graph-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/divcodes1121/divcodes1121/output/pacman-contribution-graph.svg"/>
-  <img src="https://raw.githubusercontent.com/divcodes1121/divcodes1121/output/pacman-contribution-graph.svg" width="97%" alt="pacman consuming the contribution graph"/>
-</picture>
-
-<br/><br/>
-
-<img src="https://raw.githubusercontent.com/divcodes1121/divcodes1121/main/profile-3d-contrib/profile-night-view.svg" width="97%" alt="3d contribution skyline — night view"/>
+<img src="https://raw.githubusercontent.com/divcodes1121/divcodes1121/main/profile-3d-contrib/profile-divos.svg" width="97%" alt="3d contribution skyline"/>
 
 </div>
 
@@ -271,11 +307,11 @@ Every archive keeps an index card. This one stamps itself.
 
 <br/>
 
-<samp>05 · restricted area</samp>
+<samp>07 · restricted area</samp>
 
 ## The Terminal
 
-It mentioned undocumented commands. It wasn't bluffing — the caches below are real. Open them.
+The terminal mentions undocumented commands, and it means it: the caches below are real. Open them.
 
 <br/>
 
@@ -288,7 +324,7 @@ It mentioned undocumented commands. It wasn't bluffing — the caches below are 
 
 <br/>
 
-> The video pipeline removes backgrounds with `rembg` running on ONNX — no green screen anywhere in the building. The machine imagines the scene behind you instead.
+> The video pipeline finds each match in a recording with no card recognition at all. Clash Royale draws its countdown clock only during a battle, so the clock region alone is the "am I in a match?" signal. Three small rules turn it into cut points that land within about a second of hand-cut clips.
 
 </details>
 
@@ -297,11 +333,12 @@ It mentioned undocumented commands. It wasn't bluffing — the caches below are 
 
 <br/>
 
-<samp>🏅 first system shipped — metro booking, 2024</samp><br/>
-<samp>🏅 observability unlocked — prometheus + grafana wired into the eth tracker</samp><br/>
-<samp>🏅 30 public repositories and counting</samp><br/>
-<samp>🏅 an llm pipeline that triages tickets while I sleep</samp><br/>
-<samp>🏅 contribution skyline rendered in 3d — nightly</samp>
+<samp>🏅 founded deckkies, live at deckkies.com</samp><br/>
+<samp>🏅 joined tcs as an ai/ml engineer</samp><br/>
+<samp>🏅 338 unit tests guarding a health app that never sends data off the device</samp><br/>
+<samp>🏅 a dashboard with zero dependencies and 63 tests that writes its own headline</samp><br/>
+<samp>🏅 a studio that edits its own shorts, with 100% of cuts on the beat</samp><br/>
+<samp>🏅 first system shipped: metro booking, 2024</samp>
 
 </details>
 
@@ -310,7 +347,7 @@ It mentioned undocumented commands. It wasn't bluffing — the caches below are 
 
 <br/>
 
-> You found the 30th repository. It's this one — the profile is itself a project: nine hand-authored animated SVGs, zero templates, one <a href="https://github.com/divcodes1121/divcodes1121">open source page ↗</a>.
+> You found the 31st repository: this one. The profile is a project in its own right. Every panel is a hand-drawn SVG or one rendered nightly by <a href="https://github.com/divcodes1121/divcodes1121/blob/main/scripts/generate-registers.mjs">a script with no dependencies ↗</a>. No templates.
 
 </details>
 
@@ -329,7 +366,7 @@ It mentioned undocumented commands. It wasn't bluffing — the caches below are 
 <br/>
 
 > **hidden achievement unlocked — <samp>EXPLORER</samp>**
-> You opened everything on this page. That instinct — pulling threads until the system gives up its secrets — is the whole job. If you hire people, I'd like to talk: <a href="mailto:singh.divyanshu1121@gmail.com">singh.divyanshu1121@gmail.com</a>
+> You opened everything on this page. Pulling threads until a system gives up its secrets is most of the job. If you're building something hard, I'd like to hear about it: <a href="mailto:singh.divyanshu1121@gmail.com">singh.divyanshu1121@gmail.com</a>
 
 </details>
 
@@ -343,25 +380,25 @@ It mentioned undocumented commands. It wasn't bluffing — the caches below are 
 
 <a name="contact"></a>
 
-<samp>06 · the shop</samp>
+<samp>08 · the shop</samp>
 
 ## Open a Channel
 
-Open to collaboration, internships, and hard problems.
+Open to collaboration and hard problems.
 
 <br/>
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/divyanshu-singh1121/"><img src="https://img.shields.io/badge/linkedin-%2F%2F%20divyanshu--singh1121-161B22?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn"/></a>
+<a href="https://www.linkedin.com/in/divyanshu-singh1121/"><img src="https://img.shields.io/badge/linkedin-%2F%2F%20divyanshu--singh1121-1B1A17?style=for-the-badge&logo=linkedin&logoColor=EAE4D6" alt="LinkedIn"/></a>
 &nbsp;
-<a href="mailto:singh.divyanshu1121@gmail.com"><img src="https://img.shields.io/badge/email-%2F%2F%20singh.divyanshu1121-161B22?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email"/></a>
+<a href="mailto:singh.divyanshu1121@gmail.com"><img src="https://img.shields.io/badge/email-%2F%2F%20singh.divyanshu1121-1B1A17?style=for-the-badge&logo=gmail&logoColor=EAE4D6" alt="Email"/></a>
 
 <br/><br/>
 
-<a href="https://leetcode.com/u/Div_Codes1121/"><img src="https://img.shields.io/badge/leetcode-%2F%2F%20Div__Codes1121-161B22?style=for-the-badge&logo=leetcode&logoColor=FFA116" alt="LeetCode"/></a>
+<a href="https://deckkies.com"><img src="https://img.shields.io/badge/deckkies-%2F%2F%20deckkies.com-FF5F1F?style=for-the-badge&labelColor=12110F" alt="Deckkies"/></a>
 &nbsp;
-<a href="https://github.com/divcodes1121?tab=repositories"><img src="https://img.shields.io/badge/github-%2F%2F%20divcodes1121-161B22?style=for-the-badge&logo=github&logoColor=E6EDF3" alt="GitHub"/></a>
+<a href="https://leetcode.com/u/Div_Codes1121/"><img src="https://img.shields.io/badge/leetcode-%2F%2F%20Div__Codes1121-1B1A17?style=for-the-badge&logo=leetcode&logoColor=EAE4D6" alt="LeetCode"/></a>
 
 <br/><br/>
 
@@ -375,6 +412,6 @@ Open to collaboration, internships, and hard problems.
 
 <div align="center">
 
-<img src="https://komarev.com/ghpvc/?username=divcodes1121&style=flat-square&color=8A2BE2&label=visitors" alt="visitor count"/>
+<img src="https://komarev.com/ghpvc/?username=divcodes1121&style=flat-square&color=FF5F1F&label=visitors" alt="visitor count"/>
 
 </div>

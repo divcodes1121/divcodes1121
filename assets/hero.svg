@@ -1,20 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg viewBox="0 0 880 420" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#8A2BE2"/>
-      <stop offset="1" stop-color="#00D9FF"/>
-    </linearGradient>
-    <radialGradient id="orbP" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0" stop-color="#8A2BE2" stop-opacity="0.55"/>
-      <stop offset="1" stop-color="#8A2BE2" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="orbB" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0" stop-color="#00D9FF" stop-opacity="0.4"/>
-      <stop offset="1" stop-color="#00D9FF" stop-opacity="0"/>
-    </radialGradient>
     <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
-      <circle cx="1" cy="1" r="1" fill="#30363D" opacity="0.5"/>
+      <circle cx="1" cy="1" r="1" fill="#3B3833" opacity="0.5"/>
     </pattern>
     <style>
       .sans { font-family: 'Segoe UI', system-ui, -apple-system, Helvetica, Arial, sans-serif; }
@@ -40,38 +28,42 @@
     </style>
   </defs>
 
-  <rect width="880" height="420" fill="#0D1117"/>
+  <rect width="880" height="420" fill="#12110F"/>
   <rect width="880" height="420" fill="url(#grid)"/>
-  <circle class="orb1" cx="150" cy="80" r="190" fill="url(#orbP)"/>
-  <circle class="orb2" cx="740" cy="360" r="220" fill="url(#orbB)"/>
 
-  <rect x="0" y="0" width="880" height="1.5" fill="url(#accent)" opacity="0.55"/>
+  <rect x="0" y="0" width="880" height="1.5" fill="#FF5F1F" opacity="0.55"/>
 
   <g class="in">
-    <circle cx="46" cy="42" r="4" fill="#3FB950"/>
-    <circle class="pulse" cx="46" cy="42" r="4" fill="none" stroke="#3FB950" stroke-width="1"/>
-    <text x="62" y="46" class="mono" font-size="11" letter-spacing="3" fill="#7D8590">SYSTEM ONLINE</text>
-    <text x="834" y="46" text-anchor="end" class="mono" font-size="11" letter-spacing="3" fill="#7D8590">EST. 2023 · LUCKNOW, IN</text>
+    <circle cx="46" cy="42" r="4" fill="#8DBF6A"/>
+    <circle class="pulse" cx="46" cy="42" r="4" fill="none" stroke="#8DBF6A" stroke-width="1"/>
+    <text x="62" y="46" class="mono" font-size="11" letter-spacing="3" fill="#8A8478">SYSTEM ONLINE</text>
+    <text x="834" y="46" text-anchor="end" class="mono" font-size="11" letter-spacing="3" fill="#8A8478">EST. 2023 · HYDERABAD, IN</text>
   </g>
 
-  <text x="440" y="188" text-anchor="middle" class="sans in d1" font-size="72" font-weight="800" letter-spacing="2" fill="#FFFFFF">DIVYANSHU</text>
-  <text x="440" y="252" text-anchor="middle" class="sans in d2" font-size="72" font-weight="800" letter-spacing="14" fill="#FFFFFF">SINGH</text>
-  <rect class="in d2" x="410" y="268" width="60" height="3" rx="1.5" fill="url(#accent)"/>
+  <text x="440" y="188" text-anchor="middle" class="sans in d1" font-size="72" font-weight="800" letter-spacing="2" fill="#F5F0E6">DIVYANSHU</text>
+  <text x="440" y="252" text-anchor="middle" class="sans in d2" font-size="72" font-weight="800" letter-spacing="14" fill="#F5F0E6">SINGH</text>
+  <rect class="in d2" x="410" y="268" width="60" height="3" rx="1.5" fill="#FF5F1F"/>
 
   <g class="in d3">
-    <circle cx="330" cy="299" r="2.5" fill="#8A2BE2"/>
-    <text x="440" y="304" text-anchor="middle" class="mono role" font-size="13" letter-spacing="4" fill="#A1A1AA">AI ENGINEER</text>
-    <text x="440" y="304" text-anchor="middle" class="mono role r2" font-size="13" letter-spacing="4" fill="#A1A1AA">BACKEND ARCHITECT</text>
-    <text x="440" y="304" text-anchor="middle" class="mono role r3" font-size="13" letter-spacing="4" fill="#A1A1AA">ML PRACTITIONER</text>
-    <text x="440" y="304" text-anchor="middle" class="mono role r4" font-size="13" letter-spacing="4" fill="#A1A1AA">SYSTEM DESIGNER</text>
+    <circle cx="330" cy="299" r="2.5" fill="#FF5F1F"/>
+    <text x="440" y="304" text-anchor="middle" class="mono role" font-size="13" letter-spacing="4" fill="#B3AD9F">AI/ML ENGINEER @ TCS</text>
+    <text x="440" y="304" text-anchor="middle" class="mono role r2" font-size="13" letter-spacing="4" fill="#B3AD9F">FOUNDER · DECKKIES.COM</text>
+    <text x="440" y="304" text-anchor="middle" class="mono role r3" font-size="13" letter-spacing="4" fill="#B3AD9F">BACKEND ARCHITECT</text>
+    <text x="440" y="304" text-anchor="middle" class="mono role r4" font-size="13" letter-spacing="4" fill="#B3AD9F">PRODUCT BUILDER</text>
   </g>
 
-  <text x="440" y="345" text-anchor="middle" class="sans in d4" font-size="15" fill="#A1A1AA">I build intelligent systems that survive contact with production.</text>
+  <text x="440" y="345" text-anchor="middle" class="sans in d4" font-size="15" fill="#B3AD9F">I build intelligent systems that survive contact with production.</text>
+
+  <g class="in d4 mono" font-size="10" letter-spacing="2">
+    <circle cx="46" cy="394" r="3" fill="#FF5F1F"/>
+    <text x="58" y="398" fill="#8A8478">NOW SHIPPING<tspan fill="#6B665C"> · </tspan><tspan fill="#B3AD9F">DECKKIES</tspan><tspan fill="#6B665C"> · </tspan><tspan fill="#B3AD9F">AURA</tspan><tspan fill="#6B665C"> · </tspan><tspan fill="#B3AD9F">MENSIA</tspan></text>
+    <text x="834" y="398" text-anchor="end" fill="#8A8478">DIVOS <tspan fill="#EAE4D6">v5.0</tspan></text>
+  </g>
 
   <g class="cue">
-    <text x="440" y="398" text-anchor="middle" class="mono" font-size="10" letter-spacing="4" fill="#7D8590">SCROLL</text>
-    <path d="M 434 404 L 440 410 L 446 404" fill="none" stroke="#7D8590" stroke-width="1.4" stroke-linecap="round"/>
+    <text x="440" y="398" text-anchor="middle" class="mono" font-size="10" letter-spacing="4" fill="#8A8478">SCROLL</text>
+    <path d="M 434 404 L 440 410 L 446 404" fill="none" stroke="#8A8478" stroke-width="1.4" stroke-linecap="round"/>
   </g>
 
-  <rect x="0" y="418.5" width="880" height="1.5" fill="url(#accent)" opacity="0.3"/>
+  <rect x="0" y="418.5" width="880" height="1.5" fill="#FF5F1F" opacity="0.3"/>
 </svg>
