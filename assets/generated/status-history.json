@@ -4,15 +4,15 @@
   "checks": {
    "deckkies": {
     "code": 200,
-    "ms": 135
+    "ms": 303
    },
    "health": {
     "code": 200,
-    "ms": 326
+    "ms": 247
    },
    "aura": {
     "code": 200,
-    "ms": 408
+    "ms": 220
    }
   }
  }

@@ -46,10 +46,10 @@
   <text x="84" y="288" text-anchor="middle" class="mono" font-size="12" fill="#F5F0E6">1-day streak</text>
 
   <!-- center: contributions -->
-  <text x="380" y="132" text-anchor="middle" class="mono" font-size="58" font-weight="bold" fill="#F5F0E6">222</text>
+  <text x="380" y="132" text-anchor="middle" class="mono" font-size="58" font-weight="bold" fill="#F5F0E6">224</text>
   <text x="380" y="158" text-anchor="middle" class="mono" font-size="11" letter-spacing="3" fill="#8A8478">CONTRIBUTIONS — PAST YEAR</text>
   <text x="380" y="184" text-anchor="middle" class="mono" font-size="12">
-    <tspan fill="#EAE4D6">today +3</tspan><tspan fill="#6B665C">&#160;&#160;·&#160;&#160;</tspan><tspan fill="#B3AD9F">longest 14d</tspan><tspan fill="#6B665C">&#160;&#160;·&#160;&#160;</tspan><tspan fill="#B3AD9F">0.6/day</tspan>
+    <tspan fill="#EAE4D6">today +5</tspan><tspan fill="#6B665C">&#160;&#160;·&#160;&#160;</tspan><tspan fill="#B3AD9F">longest 14d</tspan><tspan fill="#6B665C">&#160;&#160;·&#160;&#160;</tspan><tspan fill="#B3AD9F">0.6/day</tspan>
   </text>
 
   <!-- thrusters: last 14 days -->
@@ -68,7 +68,7 @@
     <rect class="bar" x="468" y="204" width="12" height="44" rx="2" fill="#FF5F1F" opacity=".85" style="animation-delay:0.60s"/>
     <rect class="bar" x="488" y="245" width="12" height="3" rx="2" fill="#EAE4D6" opacity=".85" style="animation-delay:0.66s"/>
     <rect class="bar" x="508" y="245" width="12" height="3" rx="2" fill="#FF5F1F" opacity=".85" style="animation-delay:0.72s"/>
-    <rect class="bar flick" x="528" y="239" width="12" height="9" rx="2" fill="#EAE4D6" opacity=".85" style="animation-delay:0.78s"/>
+    <rect class="bar flick" x="528" y="232" width="12" height="16" rx="2" fill="#EAE4D6" opacity=".85" style="animation-delay:0.78s"/>
 
   <!-- planet: repos + followers -->
   <circle class="breathe" cx="728" cy="150" r="40" fill="#1B1A17" stroke="#3B3833" stroke-width="1.5"/>

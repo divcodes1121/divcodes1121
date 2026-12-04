@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="0 0 880 670" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <clipPath id="slot"><rect x="0" y="60" width="880" height="670"/></clipPath>
+    <style>
+      .mono { font-family: Consolas, 'SF Mono', Menlo, monospace; }
+      .feed { animation: feed 24s cubic-bezier(.4,0,.2,1) infinite; }
+      @keyframes feed { 0% { transform: translateY(-570px); } 22% { transform: translateY(0); } 94% { transform: translateY(0); opacity: 1; } 99%,100% { transform: translateY(0); opacity: 0; } }
+      .led { animation: led 1s steps(1) infinite; }
+      @keyframes led { 50% { opacity: .3; } }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="878" height="668" rx="14" fill="#12110F" stroke="#2B2925" stroke-width="1.5"/>
+  <text x="36" y="42" class="mono" font-size="11" letter-spacing="4" fill="#8A8478">SHIP LOG</text>
+  <text x="36" y="60" class="mono" font-size="9.5" fill="#6B665C">the last 8 commits I pushed,</text>
+  <text x="36" y="74" class="mono" font-size="9.5" fill="#6B665C">reprinted every night</text>
+  <text x="844" y="42" text-anchor="end" class="mono" font-size="9.5" fill="#6B665C">source: commits api</text>
+  <text x="844" y="56" text-anchor="end" class="mono" font-size="9.5" fill="#6B665C">6 most recently pushed repos</text>
+
+  <g clip-path="url(#slot)"><g class="feed">
+    <path d="M 250 60 H 630 V 620 L 625 628 L 620 620 L 615 628 L 610 620 L 605 628 L 600 620 L 595 628 L 590 620 L 585 628 L 580 620 L 575 628 L 570 620 L 565 628 L 560 620 L 555 628 L 550 620 L 545 628 L 540 620 L 535 628 L 530 620 L 525 628 L 520 620 L 515 628 L 510 620 L 505 628 L 500 620 L 495 628 L 490 620 L 485 628 L 480 620 L 475 628 L 470 620 L 465 628 L 460 620 L 455 628 L 450 620 L 445 628 L 440 620 L 435 628 L 430 620 L 425 628 L 420 620 L 415 628 L 410 620 L 405 628 L 400 620 L 395 628 L 390 620 L 385 628 L 380 620 L 375 628 L 370 620 L 365 628 L 360 620 L 355 628 L 350 620 L 345 628 L 340 620 L 335 628 L 330 620 L 325 628 L 320 620 L 315 628 L 310 620 L 305 628 L 300 620 L 295 628 L 290 620 L 285 628 L 280 620 L 275 628 L 270 620 L 265 628 L 260 620 L 255 628 L 250 620 Z" fill="#EAE4D6"/>
+    <g transform="translate(0 60)">
+    <text x="440" y="34" text-anchor="middle" class="mono" font-size="15" font-weight="bold" letter-spacing="3" fill="#12110F">DIVOS SHIP LOG</text>
+    <text x="440" y="51" text-anchor="middle" class="mono" font-size="9" fill="#8A8478">hyderabad, in · printed 2026-12-04</text>
+    <path d="M 264 68 H 616" stroke="#12110F" stroke-dasharray="3 3"/>
+    <text x="268" y="96" class="mono" font-size="10.5" font-weight="bold" fill="#12110F">service-health-monitoring</text>
+    <text x="612" y="96" text-anchor="end" class="mono" font-size="10" fill="#12110F">01 dec</text>
+    <text x="268" y="111" class="mono" font-size="10" fill="#4A463F">link package.json to the repository</text>
+    <text x="268" y="138" class="mono" font-size="10.5" font-weight="bold" fill="#12110F">service-health-monitoring</text>
+    <text x="612" y="138" text-anchor="end" class="mono" font-size="10" fill="#12110F">01 dec</text>
+    <text x="268" y="153" class="mono" font-size="10" fill="#4A463F">normalise line endings and add a one-click vercel dep…</text>
+    <text x="268" y="180" class="mono" font-size="10.5" font-weight="bold" fill="#12110F">automation_workflow</text>
+    <text x="612" y="180" text-anchor="end" class="mono" font-size="10" fill="#12110F">01 dec</text>
+    <text x="268" y="195" class="mono" font-size="10" fill="#4A463F">work log: studio work committed, old test renders cle…</text>
+    <text x="268" y="222" class="mono" font-size="10.5" font-weight="bold" fill="#12110F">automation_workflow</text>
+    <text x="612" y="222" text-anchor="end" class="mono" font-size="10" fill="#12110F">01 dec</text>
+    <text x="268" y="237" class="mono" font-size="10" fill="#4A463F">docs: studio guide, manual sections 9-10, work log, s…</text>
+    <text x="268" y="264" class="mono" font-size="10.5" font-weight="bold" fill="#12110F">spotify_visualizer</text>
+    <text x="612" y="264" text-anchor="end" class="mono" font-size="10" fill="#12110F">18 nov</text>
+    <text x="268" y="279" class="mono" font-size="10" fill="#4A463F">lights only: remove the dotted led strip, smooth cont…</text>
+    <text x="268" y="306" class="mono" font-size="10.5" font-weight="bold" fill="#12110F">spotify_visualizer</text>
+    <text x="612" y="306" text-anchor="end" class="mono" font-size="10" fill="#12110F">18 nov</text>
+    <text x="268" y="321" class="mono" font-size="10" fill="#4A463F">fix test-media listing on vercel and enable cdn cachi…</text>
+    <text x="268" y="348" class="mono" font-size="10.5" font-weight="bold" fill="#12110F">periodtracker</text>
+    <text x="612" y="348" text-anchor="end" class="mono" font-size="10" fill="#12110F">29 jul</text>
+    <text x="268" y="363" class="mono" font-size="10" fill="#4A463F">ship prep: hosted privacy policy, real feedback addre…</text>
+    <text x="268" y="390" class="mono" font-size="10.5" font-weight="bold" fill="#12110F">periodtracker</text>
+    <text x="612" y="390" text-anchor="end" class="mono" font-size="10" fill="#12110F">28 jul</text>
+    <text x="268" y="405" class="mono" font-size="10" fill="#4A463F">rate prompt: flowers instead of stars, and a gate tha…</text>
+    <path d="M 264 424 H 616" stroke="#12110F" stroke-dasharray="3 3"/>
+    <text x="268" y="444" class="mono" font-size="10" fill="#12110F">ITEMS</text>
+    <text x="612" y="444" text-anchor="end" class="mono" font-size="10" fill="#12110F">8</text>
+    <text x="268" y="460" class="mono" font-size="10" font-weight="bold" fill="#12110F">CONTRIBUTIONS, PAST YEAR</text>
+    <text x="612" y="460" text-anchor="end" class="mono" font-size="10" font-weight="bold" fill="#12110F">224</text>
+    <text x="268" y="476" class="mono" font-size="10" fill="#12110F">STREAK</text>
+    <text x="612" y="476" text-anchor="end" class="mono" font-size="10" fill="#12110F">1 day</text>
+    <rect x="320" y="494" width="1" height="30" fill="#12110F"/><rect x="323" y="494" width="2" height="30" fill="#12110F"/><rect x="328" y="494" width="1" height="30" fill="#12110F"/><rect x="331" y="494" width="1" height="30" fill="#12110F"/><rect x="335" y="494" width="1" height="30" fill="#12110F"/><rect x="337" y="494" width="2" height="30" fill="#12110F"/><rect x="342" y="494" width="2" height="30" fill="#12110F"/><rect x="345" y="494" width="3" height="30" fill="#12110F"/><rect x="349" y="494" width="2" height="30" fill="#12110F"/><rect x="353" y="494" width="1" height="30" fill="#12110F"/><rect x="355" y="494" width="2" height="30" fill="#12110F"/><rect x="358" y="494" width="3" height="30" fill="#12110F"/><rect x="363" y="494" width="1" height="30" fill="#12110F"/><rect x="367" y="494" width="1" height="30" fill="#12110F"/><rect x="369" y="494" width="3" height="30" fill="#12110F"/><rect x="375" y="494" width="2" height="30" fill="#12110F"/><rect x="380" y="494" width="2" height="30" fill="#12110F"/><rect x="385" y="494" width="2" height="30" fill="#12110F"/><rect x="390" y="494" width="2" height="30" fill="#12110F"/><rect x="393" y="494" width="1" height="30" fill="#12110F"/><rect x="397" y="494" width="2" height="30" fill="#12110F"/><rect x="401" y="494" width="2" height="30" fill="#12110F"/><rect x="404" y="494" width="1" height="30" fill="#12110F"/><rect x="407" y="494" width="1" height="30" fill="#12110F"/><rect x="410" y="494" width="3" height="30" fill="#12110F"/><rect x="414" y="494" width="1" height="30" fill="#12110F"/><rect x="416" y="494" width="1" height="30" fill="#12110F"/><rect x="419" y="494" width="3" height="30" fill="#12110F"/><rect x="423" y="494" width="3" height="30" fill="#12110F"/><rect x="428" y="494" width="3" height="30" fill="#12110F"/><rect x="434" y="494" width="1" height="30" fill="#12110F"/><rect x="436" y="494" width="2" height="30" fill="#12110F"/><rect x="440" y="494" width="3" height="30" fill="#12110F"/><rect x="444" y="494" width="2" height="30" fill="#12110F"/><rect x="447" y="494" width="2" height="30" fill="#12110F"/><rect x="452" y="494" width="1" height="30" fill="#12110F"/><rect x="455" y="494" width="2" height="30" fill="#12110F"/><rect x="459" y="494" width="1" height="30" fill="#12110F"/><rect x="463" y="494" width="3" height="30" fill="#12110F"/><rect x="469" y="494" width="1" height="30" fill="#12110F"/><rect x="472" y="494" width="2" height="30" fill="#12110F"/><rect x="475" y="494" width="1" height="30" fill="#12110F"/><rect x="479" y="494" width="1" height="30" fill="#12110F"/><rect x="483" y="494" width="1" height="30" fill="#12110F"/><rect x="487" y="494" width="1" height="30" fill="#12110F"/><rect x="491" y="494" width="3" height="30" fill="#12110F"/><rect x="497" y="494" width="1" height="30" fill="#12110F"/><rect x="501" y="494" width="3" height="30" fill="#12110F"/><rect x="507" y="494" width="2" height="30" fill="#12110F"/><rect x="512" y="494" width="2" height="30" fill="#12110F"/><rect x="515" y="494" width="1" height="30" fill="#12110F"/><rect x="519" y="494" width="1" height="30" fill="#12110F"/><rect x="521" y="494" width="2" height="30" fill="#12110F"/><rect x="526" y="494" width="2" height="30" fill="#12110F"/><rect x="529" y="494" width="2" height="30" fill="#12110F"/><rect x="533" y="494" width="1" height="30" fill="#12110F"/><rect x="535" y="494" width="2" height="30" fill="#12110F"/><rect x="538" y="494" width="2" height="30" fill="#12110F"/><rect x="542" y="494" width="1" height="30" fill="#12110F"/><rect x="545" y="494" width="2" height="30" fill="#12110F"/><rect x="548" y="494" width="1" height="30" fill="#12110F"/><rect x="551" y="494" width="3" height="30" fill="#12110F"/><rect x="557" y="494" width="1" height="30" fill="#12110F"/><rect x="559" y="494" width="1" height="30" fill="#12110F"/>
+    <text x="440" y="542" text-anchor="middle" class="mono" font-size="9" fill="#8A8478">no refunds on shipped code · thank you</text>
+    </g>
+  </g></g>
+
+  <rect x="220" y="38" width="440" height="26" rx="5" fill="#1B1A17" stroke="#3B3833"/>
+  <rect x="244" y="57" width="392" height="4" fill="#0B0A09"/>
+  <circle class="led" cx="646" cy="51" r="2.5" fill="#8DBF6A"/>
+</svg>
