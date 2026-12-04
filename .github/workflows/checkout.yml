@@ -1,0 +1,57 @@
+name: Checkout Card
+
+# A visitor opens an issue titled "checkout" (the README links to a prefilled
+# one). We stamp their GitHub username on the library card, reply, and close
+# the issue. Only the login is used; issue text is ignored.
+on:
+  issues:
+    types: [opened]
+
+concurrency:
+  group: checkout-card
+  cancel-in-progress: false
+
+jobs:
+  stamp:
+    if: startsWith(github.event.issue.title, 'checkout')
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      issues: write
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Stamp the card
+        run: node scripts/checkout.mjs
+        env:
+          SIGNER: ${{ github.event.issue.user.login }}
+
+      - name: Commit the card
+        env:
+          SIGNER: ${{ github.event.issue.user.login }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/generated/checkout.json assets/generated/checkout.svg
+          git diff --staged --quiet && exit 0
+          git commit -m "chore: stamp checkout card for $SIGNER"
+          for i in 1 2 3; do
+            git pull --rebase origin main && git push && exit 0
+            sleep $((i * 5))
+          done
+          exit 1
+
+      - name: Reply and close
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_REPO: ${{ github.repository }}
+          NUMBER: ${{ github.event.issue.number }}
+          SIGNER: ${{ github.event.issue.user.login }}
+        run: |
+          gh issue comment "$NUMBER" --body "Stamped. $SIGNER is on the checkout card now. The profile can take a minute or two to show it (GitHub caches images). Thanks for stopping by."
+          gh issue close "$NUMBER"

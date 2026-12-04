@@ -35,12 +35,12 @@
     <text class="ln o1a" x="32" y="96" fill="#B3AD9F">about · deckkies · projects · status · contact · github</text>
     <text class="ln o1b" x="32" y="118" fill="#8A8478">...plus a few undocumented ones. try your luck.</text>
 
-    <text class="ln c2" x="32" y="152"><tspan fill="#FF5F1F">❯</tspan><tspan fill="#EAE4D6" dx="8">sudo become_10x_engineer</tspan></text>
-    <text class="ln o2a" x="32" y="176" fill="#B3AD9F">[sudo] password for divyanshu: ••••••••</text>
-    <text class="ln o2b" x="32" y="198"><tspan fill="#FF5F1F">access denied.</tspan><tspan fill="#8A8478" dx="8">nice try ;)</tspan></text>
+    <text class="ln c2" x="32" y="152"><tspan fill="#FF5F1F">❯</tspan><tspan fill="#EAE4D6" dx="8">ls ~/shipped</tspan></text>
+    <text class="ln o2a" x="32" y="176" fill="#B3AD9F">deckkies/  aura/  mensia/  service-health/  cr-ai-workflow/</text>
+    <text class="ln o2b" x="32" y="198" fill="#B3AD9F">llm-triage/  eth-tracker/  metro-booking/</text>
 
-    <text class="ln c3" x="32" y="232"><tspan fill="#FF5F1F">❯</tspan><tspan fill="#EAE4D6" dx="8">coffee</tspan></text>
-    <text class="ln o3" x="32" y="256"><tspan fill="#B3AD9F">brewing</tspan><tspan fill="#FF5F1F" dx="8">██████████</tspan><tspan fill="#B3AD9F" dx="8">done — motivation restored.</tspan></text>
+    <text class="ln c3" x="32" y="232"><tspan fill="#FF5F1F">❯</tspan><tspan fill="#EAE4D6" dx="8">head -1 how-i-work.md</tspan></text>
+    <text class="ln o3" x="32" y="256"><tspan fill="#FF5F1F">#</tspan><tspan fill="#EAE4D6" dx="8">claim only what the data shows.</tspan></text>
 
     <text class="ln c4" x="32" y="290"><tspan fill="#FF5F1F">❯</tspan><tspan fill="#EAE4D6" dx="8">whoami</tspan></text>
     <text class="ln o4" x="32" y="314" fill="#B3AD9F">ai/ml engineer @ tcs · founder, deckkies.com · hyderabad</text>

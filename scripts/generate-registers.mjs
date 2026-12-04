@@ -1,4 +1,4 @@
-// generate-registers.mjs — renders assets/generated/{station,cargo,forge,pulse,status}.svg
+// generate-registers.mjs — renders assets/generated/{station,cargo,forge,pulse,status,shiplog}.svg
 // from live data (GitHub GraphQL/REST, LeetCode, one probe per live product).
 // Runs in Actions with GITHUB_TOKEN; no dependencies.
 import { mkdir, readFile, writeFile } from "node:fs/promises";
@@ -382,6 +382,95 @@ const pulse = `<?xml version="1.0" encoding="UTF-8"?>
 </svg>
 `;
 
+// ── shiplog.svg — recent commits, printed as a thermal receipt ─────
+// Latest commits by USER across the most recently pushed original repos.
+const esc = s => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+let shiplog = null;
+try {
+  const recent = own.filter(r => r.name.toLowerCase() !== USER.toLowerCase())
+    .sort((a, b) => b.pushed_at.localeCompare(a.pushed_at)).slice(0, 6);
+  let items = [];
+  for (const r of recent) {
+    try {
+      const cs = await rest(`/repos/${USER}/${r.name}/commits?per_page=5&author=${USER}`);
+      for (const c of cs) {
+        const msg = (c.commit.message || "").split("\n")[0].trim();
+        if (!msg || /^merge\b/i.test(msg)) continue;
+        items.push({ repo: r.name.toLowerCase(), msg, date: c.commit.author.date });
+      }
+    } catch { /* empty repo */ }
+  }
+  // newest first, at most two per repo so one busy repo can't fill the receipt
+  const perRepo = {};
+  items = items.sort((a, b) => b.date.localeCompare(a.date))
+    .filter(it => (perRepo[it.repo] = (perRepo[it.repo] || 0) + 1) <= 2).slice(0, 8);
+  const MON = ["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"];
+  const short = iso => `${iso.slice(8, 10)} ${MON[+iso.slice(5, 7) - 1]}`;
+  const cut = (s, n) => (s.length > n ? s.slice(0, n - 1) + "…" : s);
+  const RX = 250, RW = 380, ITEM = 42, TOP = 60;
+  const bodyH = 96 + items.length * ITEM + 128;
+  const ink = "#12110F", paper = "#EAE4D6", faint = "#8A8478";
+  const rows = items.map((it, k) => {
+    const y = 96 + k * ITEM;
+    return `<text x="${RX + 18}" y="${y}" class="mono" font-size="10.5" font-weight="bold" fill="${ink}">${esc(cut(it.repo, 34))}</text>
+    <text x="${RX + RW - 18}" y="${y}" text-anchor="end" class="mono" font-size="10" fill="${ink}">${short(it.date)}</text>
+    <text x="${RX + 18}" y="${y + 15}" class="mono" font-size="10" fill="#4A463F">${esc(cut(it.msg.toLowerCase(), 54))}</text>`;
+  }).join("\n    ");
+  const yEnd = 96 + items.length * ITEM;
+  let h = 0; for (const ch of new Date().toISOString().slice(0, 10)) h = (h * 31 + ch.charCodeAt(0)) >>> 0;
+  let bx = RX + 70; const bars = [];
+  while (bx < RX + RW - 70) { h = (h * 1103515245 + 12345) >>> 0; const w = 1 + (h >>> 28) % 3; bars.push(`<rect x="${bx}" y="${yEnd + 62}" width="${w}" height="30" fill="${ink}"/>`); bx += w + 1 + ((h >>> 24) % 3); }
+  const teeth = [];
+  for (let x = RX + RW; x > RX; x -= 10) teeth.push(`L ${x - 5} ${TOP + bodyH + 8} L ${x - 10} ${TOP + bodyH}`);
+  const PH = TOP + bodyH + 50;
+  shiplog = `<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="0 0 880 ${PH}" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <clipPath id="slot"><rect x="0" y="${TOP}" width="880" height="${PH}"/></clipPath>
+    <style>
+      .mono { font-family: ${MONO}; }
+      .feed { animation: feed 24s cubic-bezier(.4,0,.2,1) infinite; }
+      @keyframes feed { 0% { transform: translateY(-${bodyH + 10}px); } 22% { transform: translateY(0); } 94% { transform: translateY(0); opacity: 1; } 99%,100% { transform: translateY(0); opacity: 0; } }
+      .led { animation: led 1s steps(1) infinite; }
+      @keyframes led { 50% { opacity: .3; } }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="878" height="${PH - 2}" rx="14" fill="${C.bg}" stroke="${C.line}" stroke-width="1.5"/>
+  <text x="36" y="42" class="mono" font-size="11" letter-spacing="4" fill="${C.muted}">SHIP LOG</text>
+  <text x="36" y="60" class="mono" font-size="9.5" fill="${C.dim}">the last ${items.length} commits I pushed,</text>
+  <text x="36" y="74" class="mono" font-size="9.5" fill="${C.dim}">reprinted every night</text>
+  <text x="844" y="42" text-anchor="end" class="mono" font-size="9.5" fill="${C.dim}">source: commits api</text>
+  <text x="844" y="56" text-anchor="end" class="mono" font-size="9.5" fill="${C.dim}">${recent.length} most recently pushed repos</text>
+
+  <g clip-path="url(#slot)"><g class="feed">
+    <path d="M ${RX} ${TOP} H ${RX + RW} V ${TOP + bodyH} ${teeth.join(" ")} Z" fill="${paper}"/>
+    <g transform="translate(0 ${TOP})">
+    <text x="${RX + RW / 2}" y="34" text-anchor="middle" class="mono" font-size="15" font-weight="bold" letter-spacing="3" fill="${ink}">DIVOS SHIP LOG</text>
+    <text x="${RX + RW / 2}" y="51" text-anchor="middle" class="mono" font-size="9" fill="${faint}">hyderabad, in · printed ${new Date().toISOString().slice(0, 10)}</text>
+    <path d="M ${RX + 14} 68 H ${RX + RW - 14}" stroke="${ink}" stroke-dasharray="3 3"/>
+    ${rows}
+    <path d="M ${RX + 14} ${yEnd - 8} H ${RX + RW - 14}" stroke="${ink}" stroke-dasharray="3 3"/>
+    <text x="${RX + 18}" y="${yEnd + 12}" class="mono" font-size="10" fill="${ink}">ITEMS</text>
+    <text x="${RX + RW - 18}" y="${yEnd + 12}" text-anchor="end" class="mono" font-size="10" fill="${ink}">${items.length}</text>
+    <text x="${RX + 18}" y="${yEnd + 28}" class="mono" font-size="10" font-weight="bold" fill="${ink}">CONTRIBUTIONS, PAST YEAR</text>
+    <text x="${RX + RW - 18}" y="${yEnd + 28}" text-anchor="end" class="mono" font-size="10" font-weight="bold" fill="${ink}">${nf.format(total)}</text>
+    <text x="${RX + 18}" y="${yEnd + 44}" class="mono" font-size="10" fill="${ink}">STREAK</text>
+    <text x="${RX + RW - 18}" y="${yEnd + 44}" text-anchor="end" class="mono" font-size="10" fill="${ink}">${cur} day${cur === 1 ? "" : "s"}</text>
+    ${bars.join("")}
+    <text x="${RX + RW / 2}" y="${yEnd + 110}" text-anchor="middle" class="mono" font-size="9" fill="${faint}">no refunds on shipped code · thank you</text>
+    </g>
+  </g></g>
+
+  <rect x="${RX - 30}" y="${TOP - 22}" width="${RW + 60}" height="26" rx="5" fill="#1B1A17" stroke="${C.line2}"/>
+  <rect x="${RX - 6}" y="${TOP - 3}" width="${RW + 12}" height="4" fill="#0B0A09"/>
+  <circle class="led" cx="${RX + RW + 16}" cy="${TOP - 9}" r="2.5" fill="${C.ok}"/>
+</svg>
+`;
+  console.log({ shiplog: items.length });
+} catch (e) {
+  console.warn(`shiplog skipped: ${e.message} — previous shiplog.svg kept`);
+}
+
 // ── status.svg — the live products, probed once a night ───────────
 // One GET per product per run. History lives beside the SVG so the strip
 // fills in night by night; a probe failure never fails the job.
@@ -469,4 +558,5 @@ await writeFile("assets/generated/cargo.svg", cargo);
 await writeFile("assets/generated/pulse.svg", pulse);
 if (forge) await writeFile("assets/generated/forge.svg", forge);
 if (status) await writeFile("assets/generated/status.svg", status);
-console.log(`wrote station, cargo, pulse${forge ? ", forge" : ""}${status ? ", status" : ""}`);
+if (shiplog) await writeFile("assets/generated/shiplog.svg", shiplog);
+console.log(`wrote station, cargo, pulse${forge ? ", forge" : ""}${status ? ", status" : ""}${shiplog ? ", shiplog" : ""}`);

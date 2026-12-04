@@ -1,6 +1,6 @@
 <!-- ═════════════════════════════════════════════════════════════════
-     divos v5.0 — charcoal, cream, one signal orange
-     designed & built by hand · github.com/divcodes1121
+     divos v5 — charcoal, cream, one signal orange
+     every panel is drawn by hand or rendered by a script in this repo
      ═════════════════════════════════════════════════════════════════ -->
 
 <img src="https://raw.githubusercontent.com/divcodes1121/divcodes1121/main/assets/hero.svg" width="100%" alt="Divyanshu Singh — AI/ML engineer at TCS, founder of Deckkies"/>
@@ -15,7 +15,7 @@
 &nbsp;&nbsp;
 <a href="https://www.linkedin.com/in/divyanshu-singh1121/"><img src="https://img.shields.io/badge/LINKEDIN-1B1A17?style=for-the-badge&logo=linkedin&logoColor=EAE4D6" alt="LinkedIn"/></a>
 &nbsp;&nbsp;
-<a href="#contact"><img src="https://img.shields.io/badge/CONTACT-EAE4D6?style=for-the-badge" alt="Contact"/></a>
+<a href="#checkout"><img src="https://img.shields.io/badge/SIGN%20THE%20CARD-EAE4D6?style=for-the-badge" alt="Sign the checkout card"/></a>
 
 </div>
 
@@ -26,14 +26,6 @@
 <br/>
 
 <img src="https://raw.githubusercontent.com/divcodes1121/divcodes1121/main/assets/boot.svg" width="100%" alt="divos boot sequence"/>
-
-<br/><br/>
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/divcodes1121/divcodes1121/main/assets/palette.svg" width="72%" alt="command palette"/>
-
-</div>
 
 <br/>
 
@@ -49,7 +41,7 @@
 
 <div align="center">
 
-<samp>[&nbsp;<a href="#arena">enter arena</a>&nbsp;]&nbsp;&nbsp;[&nbsp;<a href="#lab">enter lab</a>&nbsp;]&nbsp;&nbsp;[&nbsp;<a href="#analytics">open library</a>&nbsp;]&nbsp;&nbsp;[&nbsp;<a href="#stack">descend mine</a>&nbsp;]&nbsp;&nbsp;[&nbsp;<a href="#projects">board rocket</a>&nbsp;]&nbsp;&nbsp;[&nbsp;<a href="#contact">visit shop</a>&nbsp;]</samp>
+<samp>[&nbsp;<a href="#arena">enter arena</a>&nbsp;]&nbsp;&nbsp;[&nbsp;<a href="#lab">enter lab</a>&nbsp;]&nbsp;&nbsp;[&nbsp;<a href="#projects">board rocket</a>&nbsp;]&nbsp;&nbsp;[&nbsp;<a href="#stack">descend mine</a>&nbsp;]&nbsp;&nbsp;[&nbsp;<a href="#analytics">open library</a>&nbsp;]&nbsp;&nbsp;[&nbsp;<a href="#contact">visit shop</a>&nbsp;]</samp>
 
 </div>
 
@@ -93,9 +85,22 @@ AI/ML engineer at TCS by day. In the rest of my time I build products and ship t
 
 <br/>
 
-<img src="https://raw.githubusercontent.com/divcodes1121/divcodes1121/main/assets/os.svg" width="100%" alt="system monitor and system info"/>
+<img src="https://raw.githubusercontent.com/divcodes1121/divcodes1121/main/assets/os.svg" width="100%" alt="datasheet — role, venture, current build, stack, locale, availability"/>
 
-<br/><br/>
+<br/>
+
+### How I work
+
+Each habit below links to a repo where you can see it in practice.
+
+<samp>01</samp> **Claim only what the data shows.** My video pipeline never titles a match a "win": it can't detect winners yet, so no title says so. [↗](https://github.com/divcodes1121/Automation_Workflow)<br/>
+<samp>02</samp> **Fewer dependencies, fewer surprises.** Service Health and Aura run on plain Node, so there's no `npm install` to break. [↗](https://github.com/divcodes1121/Service-Health-Monitoring)<br/>
+<samp>03</samp> **Test the arithmetic and keep the UI thin.** Mensia's cycle maths lives in plain modules covered by 338 tests that run in seconds. [↗](https://github.com/divcodes1121/PeriodTracker)<br/>
+<samp>04</samp> **Look before believing.** Take a screenshot before trusting a visual change. Some bugs pass the type-checker and every test but are obvious in an image. [↗](https://github.com/divcodes1121/PeriodTracker)<br/>
+<samp>05</samp> **The user's data stays theirs.** Mensia is local-first, with no account and no analytics. Aura logs in with PKCE, so there's no client secret anywhere. [↗](https://github.com/divcodes1121/Spotify_Visualizer)<br/>
+<samp>06</samp> **Draw boundaries in JSON.** The analyzer, editor and asset library never import each other; they only share files on disk. [↗](https://github.com/divcodes1121/Automation_Workflow)
+
+<br/>
 
 <img src="https://raw.githubusercontent.com/divcodes1121/divcodes1121/main/assets/roadmap.svg" width="100%" alt="current build pipeline"/>
 
@@ -148,26 +153,25 @@ The biggest pipeline first, drawn as a blueprint because that's how it was plann
 
 <br/>
 
-### The earlier builds
+### Field guide
 
-**LLM Ticket Triage:** an inbox that reads, prioritizes and routes itself. A language-model pipeline that classifies support tickets by intent, sentiment and priority, then picks the destination queue.<br/>
-<samp>javascript · node · llm apis · mongodb&nbsp;&nbsp;—&nbsp;&nbsp;<a href="https://github.com/divcodes1121/LLM-Powered-AI-Support-Ticket-Management-System">source ↗</a></samp>
+What's in the other repositories, and whether each is worth your click.
 
-**Ethereum Deposit Tracker:** monitoring with receipts. A chain scraper feeding MongoDB and Telegram alerts, instrumented with Prometheus and Grafana.<br/>
-<samp>typescript · mongodb · prometheus · grafana · docker&nbsp;&nbsp;—&nbsp;&nbsp;<a href="https://github.com/divcodes1121/Eth-deposit-tracker">source ↗</a></samp>
+| repository | what it is | status | open it if… |
+|:--|:--|:--|:--|
+| [Automation_Workflow](https://github.com/divcodes1121/Automation_Workflow) | CR AI Workflow: recordings → edited Shorts → YouTube | <samp>active</samp> | you want computer vision and an editing pipeline end to end |
+| [Spotify_Visualizer](https://github.com/divcodes1121/Spotify_Visualizer) | Aura, a visual Spotify player | <samp>live</samp> | you like UI craft: synced lyrics, edge lights, glass |
+| [Service-Health-Monitoring](https://github.com/divcodes1121/Service-Health-Monitoring) | an SRE morning dashboard | <samp>live</samp> | you want small, readable code with real tests |
+| [PeriodTracker](https://github.com/divcodes1121/PeriodTracker) | Mensia, a cycle-care app (Expo) | <samp>ship prep</samp> | you care about privacy-first mobile apps |
+| [LLM-Powered-AI-Support-Ticket-Management-System](https://github.com/divcodes1121/LLM-Powered-AI-Support-Ticket-Management-System) | LLM ticket triage | <samp>stable</samp> | you want an LLM classification pipeline |
+| [CDP-Support-Agent](https://github.com/divcodes1121/CDP-Support-Agent) | how-to chatbot over four CDPs' docs | <samp>stable</samp> | you want retrieval built without an LLM (TF-IDF) |
+| [Eth-deposit-tracker](https://github.com/divcodes1121/Eth-deposit-tracker) | chain scraper with alerts and dashboards | <samp>stable · 2024</samp> | you want Prometheus and Grafana wired in |
+| [Metro-Ticket-Booking-System](https://github.com/divcodes1121/Metro-Ticket-Booking-System) | Spring Boot reservations | <samp>stable · 2024</samp> | you want seat locking under concurrent load |
+| [AR-Augmented-Reality-App](https://github.com/divcodes1121/AR-Augmented-Reality-App) | Android AR in Kotlin | <samp>early</samp> | you're curious about AR on Android |
+| [leetcode-solutions](https://github.com/divcodes1121/leetcode-solutions) | written-up DSA solutions | <samp>log</samp> | you're preparing for interviews too |
+| [the 2023 shelf](https://github.com/divcodes1121?tab=repositories&q=&type=source&sort=name) | weather app, stopwatch, tic-tac-toe and more | <samp>archive</samp> | you want to see where it started |
 
-**Metro Booking System:** Spring Boot reservations with seat locking, schedules and e-ticket delivery under simultaneous load.<br/>
-<samp>java · spring boot · mysql&nbsp;&nbsp;—&nbsp;&nbsp;<a href="https://github.com/divcodes1121/Metro-Ticket-Booking-System">source ↗</a></samp>
-
-<br/>
-
-<img src="https://raw.githubusercontent.com/divcodes1121/divcodes1121/main/assets/radar.svg" width="100%" alt="repository radar — six more contacts on scope"/>
-
-<div align="center">
-
-<samp><a href="https://github.com/divcodes1121?tab=repositories">25 more beyond range ↗</a></samp>
-
-</div>
+<sub><samp>live: deployed and answering · active: commits this month · stable: finished, not under active work · early: prototype · archive: learning projects</samp></sub>
 
 <br/>
 
@@ -201,39 +205,7 @@ Every night a GitHub Action sends one request to each live product and records w
 
 <br/>
 
-<div align="center">
-
-<samp>core languages</samp>
-
-<br/><br/>
-
-<img src="https://skillicons.dev/icons?i=python,typescript,javascript,java,kotlin,cs,cpp,bash&theme=dark" alt="languages"/>
-
-<br/><br/>
-
-<samp>intelligence</samp>&nbsp;&nbsp;&nbsp;&nbsp;<samp>services</samp>
-
-<br/><br/>
-
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv&theme=dark" alt="ai and ml"/>&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=nodejs,fastapi,flask,django,spring&theme=dark" alt="backend"/>
-
-<br/><br/>
-
-<samp>apps</samp>&nbsp;&nbsp;&nbsp;&nbsp;<samp>persistence</samp>
-
-<br/><br/>
-
-<img src="https://skillicons.dev/icons?i=react,expo,dotnet&theme=dark" alt="apps"/>&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis&theme=dark" alt="databases"/>
-
-<br/><br/>
-
-<samp>infrastructure</samp>&nbsp;&nbsp;&nbsp;&nbsp;<samp>daily drivers</samp>
-
-<br/><br/>
-
-<img src="https://skillicons.dev/icons?i=vercel,aws,azure,docker,kubernetes&theme=dark" alt="cloud and devops"/>&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=git,linux,vscode,postman,figma&theme=dark" alt="tools"/>
-
-</div>
+<img src="https://raw.githubusercontent.com/divcodes1121/divcodes1121/main/assets/stack.svg" width="100%" alt="parts bin — languages, intelligence, services, apps, data, infra, media, bench"/>
 
 <br/>
 
@@ -247,21 +219,13 @@ Every night a GitHub Action sends one request to each live product and records w
 
 ## Records &amp; Ledgers
 
-Every archive keeps an index card. This one updates itself.
+Everything in this section is rebuilt every night from real data.
 
 <br/>
 
-<img src="https://raw.githubusercontent.com/divcodes1121/divcodes1121/main/assets/ledger.svg" width="100%" alt="ledger — records of construction"/>
+<img src="https://raw.githubusercontent.com/divcodes1121/divcodes1121/main/assets/generated/shiplog.svg" width="100%" alt="ship log — my latest commits, printed as a receipt"/>
 
 <br/><br/>
-
-<div align="center">
-
-<samp>live registers, regenerated nightly from real data</samp>
-
-</div>
-
-<br/>
 
 <img src="https://raw.githubusercontent.com/divcodes1121/divcodes1121/main/assets/generated/station.svg" width="100%" alt="command deck — streak, yearly contributions, last 14 days, repositories"/>
 
@@ -275,23 +239,17 @@ Every archive keeps an index card. This one updates itself.
 
 <br/><br/>
 
-<img src="https://raw.githubusercontent.com/divcodes1121/divcodes1121/main/assets/generated/forge.svg" width="100%" alt="the forge — leetcode problems by difficulty"/>
+<a href="https://leetcode.com/u/Div_Codes1121/"><img src="https://raw.githubusercontent.com/divcodes1121/divcodes1121/main/assets/generated/forge.svg" width="100%" alt="the forge — leetcode problems by difficulty"/></a>
+
+<br/><br/>
+
+<a name="checkout"></a>
+
+<a href="https://github.com/divcodes1121/divcodes1121/issues/new?title=checkout&body=Press%20%22Submit%20new%20issue%22%20and%20you%27re%20done.%20A%20workflow%20stamps%20your%20GitHub%20username%20on%20the%20checkout%20card%20and%20closes%20this%20issue.%20Nothing%20you%20type%20here%20is%20used."><img src="https://raw.githubusercontent.com/divcodes1121/divcodes1121/main/assets/generated/checkout.svg" width="100%" alt="library checkout card — visitors who signed it"/></a>
 
 <div align="center">
 
-<samp><a href="https://leetcode.com/u/Div_Codes1121/">inspect the forge on leetcode ↗</a></samp>
-
-<br/><br/>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/divcodes1121/divcodes1121/output/github-snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/divcodes1121/divcodes1121/output/github-snake.svg"/>
-  <img src="https://raw.githubusercontent.com/divcodes1121/divcodes1121/output/github-snake.svg" width="97%" alt="snake eating the contribution graph"/>
-</picture>
-
-<br/><br/>
-
-<img src="https://raw.githubusercontent.com/divcodes1121/divcodes1121/main/profile-3d-contrib/profile-divos.svg" width="97%" alt="3d contribution skyline"/>
+<a href="https://github.com/divcodes1121/divcodes1121/issues/new?title=checkout&body=Press%20%22Submit%20new%20issue%22%20and%20you%27re%20done.%20A%20workflow%20stamps%20your%20GitHub%20username%20on%20the%20checkout%20card%20and%20closes%20this%20issue.%20Nothing%20you%20type%20here%20is%20used."><img src="https://img.shields.io/badge/SIGN%20THE%20CHECKOUT%20CARD%20%E2%86%92-FF5F1F?style=for-the-badge&labelColor=12110F" alt="Sign the checkout card"/></a>
 
 </div>
 
@@ -347,7 +305,7 @@ The terminal mentions undocumented commands, and it means it: the caches below a
 
 <br/>
 
-> You found the 31st repository: this one. The profile is a project in its own right. Every panel is a hand-drawn SVG or one rendered nightly by <a href="https://github.com/divcodes1121/divcodes1121/blob/main/scripts/generate-registers.mjs">a script with no dependencies ↗</a>. No templates.
+> You found the 31st repository: this one. The profile is a project in its own right. Every panel on it is drawn by hand or rendered by <a href="https://github.com/divcodes1121/divcodes1121/tree/main/scripts">scripts with no dependencies ↗</a>, and no third-party stats widgets. The punch card in the shop is real IBM 029 code, so try decoding it.
 
 </details>
 
@@ -384,9 +342,13 @@ The terminal mentions undocumented commands, and it means it: the caches below a
 
 ## Open a Channel
 
-Open to collaboration and hard problems.
+Open to collaboration and hard problems. My card:
 
 <br/>
+
+<img src="https://raw.githubusercontent.com/divcodes1121/divcodes1121/main/assets/punchcard.svg" width="100%" alt="IBM 80-column punch card encoding: Divyanshu Singh - AI/ML engineer @ TCS - founder, deckkies.com - Hyderabad, IN"/>
+
+<br/><br/>
 
 <div align="center">
 
@@ -412,6 +374,6 @@ Open to collaboration and hard problems.
 
 <div align="center">
 
-<img src="https://komarev.com/ghpvc/?username=divcodes1121&style=flat-square&color=FF5F1F&label=visitors" alt="visitor count"/>
+<sub><samp>last reviewed 2026-12-04 · panels in the library and ground control update themselves every night</samp></sub>
 
 </div>

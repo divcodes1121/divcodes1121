@@ -1,95 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg viewBox="0 0 880 430" xmlns="http://www.w3.org/2000/svg">
-  <defs>
-    <style>
-      .mono { font-family: Consolas, 'SF Mono', Menlo, monospace; }
-      .sans { font-family: 'Segoe UI', system-ui, sans-serif; }
-      .fill { transform-box: fill-box; transform-origin: left center; transform: scaleX(0);
-              animation: fill 14s cubic-bezier(.25,0,.2,1) infinite; }
-      @keyframes fill { 0% { transform: scaleX(0); } 8% { transform: scaleX(1); } 92% { transform: scaleX(1); } 100% { transform: scaleX(0); } }
-      .f1 { animation-delay: .1s; } .f2 { animation-delay: .22s; } .f3 { animation-delay: .34s; }
-      .f4 { animation-delay: .46s; } .f5 { animation-delay: .58s; } .f6 { animation-delay: .7s; }
-      .f7 { animation-delay: .82s; } .f8 { animation-delay: .94s; }
-      .pulse { transform-box: fill-box; transform-origin: center; animation: pulse 2.4s ease-out infinite; }
-      @keyframes pulse { 0% { transform: scale(1); opacity: .7; } 100% { transform: scale(3); opacity: 0; } }
-      .tick { animation: tick 4s steps(1) infinite; }
-      @keyframes tick { 0%,100% { opacity: 1; } 50% { opacity: .35; } }
-    </style>
-  </defs>
-
-  <!-- LEFT · SYSTEM MONITOR -->
-  <rect x="1" y="1" width="428" height="428" rx="14" fill="#12110F" stroke="#2B2925" stroke-width="1.5"/>
-  <text x="28" y="40" class="mono" font-size="11" letter-spacing="4" fill="#8A8478">SYSTEM MONITOR</text>
-  <text x="402" y="40" text-anchor="end" class="mono tick" font-size="11" fill="#8DBF6A">LIVE</text>
-  <rect x="28" y="52" width="374" height="1" fill="#2B2925"/>
-
-  <g class="mono" font-size="12">
-    <text x="28" y="90" fill="#EAE4D6">backend</text>
-    <rect x="160" y="82" width="200" height="6" rx="3" fill="#2B2925"/>
-    <rect class="fill f1" x="160" y="82" width="176" height="6" rx="3" fill="#FF5F1F"/>
-    <text x="402" y="90" text-anchor="end" fill="#EAE4D6">88</text>
-
-    <text x="28" y="132" fill="#EAE4D6">problem solving</text>
-    <rect x="160" y="124" width="200" height="6" rx="3" fill="#2B2925"/>
-    <rect class="fill f2" x="160" y="124" width="168" height="6" rx="3" fill="#FF5F1F"/>
-    <text x="402" y="132" text-anchor="end" fill="#EAE4D6">84</text>
-
-    <text x="28" y="174" fill="#EAE4D6">ai engine</text>
-    <rect x="160" y="166" width="200" height="6" rx="3" fill="#2B2925"/>
-    <rect class="fill f3" x="160" y="166" width="164" height="6" rx="3" fill="#FF5F1F"/>
-    <text x="402" y="174" text-anchor="end" fill="#EAE4D6">82</text>
-
-    <text x="28" y="216" fill="#EAE4D6">machine learning</text>
-    <rect x="160" y="208" width="200" height="6" rx="3" fill="#2B2925"/>
-    <rect class="fill f4" x="160" y="208" width="160" height="6" rx="3" fill="#FF5F1F"/>
-    <text x="402" y="216" text-anchor="end" fill="#EAE4D6">80</text>
-
-    <text x="28" y="258" fill="#EAE4D6">databases</text>
-    <rect x="160" y="250" width="200" height="6" rx="3" fill="#2B2925"/>
-    <rect class="fill f5" x="160" y="250" width="152" height="6" rx="3" fill="#FF5F1F"/>
-    <text x="402" y="258" text-anchor="end" fill="#EAE4D6">76</text>
-
-    <text x="28" y="300" fill="#EAE4D6">system design</text>
-    <rect x="160" y="292" width="200" height="6" rx="3" fill="#2B2925"/>
-    <rect class="fill f6" x="160" y="292" width="148" height="6" rx="3" fill="#FF5F1F"/>
-    <text x="402" y="300" text-anchor="end" fill="#EAE4D6">74</text>
-
-    <text x="28" y="342" fill="#EAE4D6">cloud infra</text>
-    <rect x="160" y="334" width="200" height="6" rx="3" fill="#2B2925"/>
-    <rect class="fill f7" x="160" y="334" width="140" height="6" rx="3" fill="#FF5F1F"/>
-    <text x="402" y="342" text-anchor="end" fill="#EAE4D6">70</text>
-
-    <text x="28" y="384" fill="#EAE4D6">devops</text>
-    <rect x="160" y="376" width="200" height="6" rx="3" fill="#2B2925"/>
-    <rect class="fill f8" x="160" y="376" width="132" height="6" rx="3" fill="#FF5F1F"/>
-    <text x="402" y="384" text-anchor="end" fill="#EAE4D6">66</text>
-  </g>
-
-  <!-- RIGHT · SYSTEM INFO -->
-  <rect x="451" y="1" width="428" height="428" rx="14" fill="#12110F" stroke="#2B2925" stroke-width="1.5"/>
-  <text x="478" y="40" class="mono" font-size="11" letter-spacing="4" fill="#8A8478">SYSTEM INFO</text>
-  <text x="852" y="40" text-anchor="end" class="mono" font-size="11" fill="#8A8478">divos 5.0</text>
-  <rect x="478" y="52" width="374" height="1" fill="#2B2925"/>
-
-  <g class="mono" font-size="12">
-    <text x="478" y="92" fill="#6B665C" letter-spacing="2">ROLE</text>
-    <text x="478" y="112" fill="#EAE4D6" font-size="13">ai/ml engineer @ tcs · founder, deckkies</text>
-
-    <text x="478" y="152" fill="#6B665C" letter-spacing="2">CURRENT BUILD</text>
-    <text x="478" y="172" fill="#EAE4D6" font-size="13">deckkies — coach assist · deck wizard</text>
-
-    <text x="478" y="212" fill="#6B665C" letter-spacing="2">CORE STACK</text>
-    <text x="478" y="232" fill="#EAE4D6" font-size="13">python · typescript · node · java</text>
-
-    <text x="478" y="272" fill="#6B665C" letter-spacing="2">SHIPS TO</text>
-    <text x="478" y="292" fill="#EAE4D6" font-size="13">vercel · aws · docker · expo</text>
-
-    <text x="478" y="332" fill="#6B665C" letter-spacing="2">LOCALE</text>
-    <text x="478" y="352" fill="#EAE4D6" font-size="13">hyderabad, in — utc+05:30</text>
-
-    <text x="478" y="392" fill="#6B665C" letter-spacing="2">AVAILABILITY</text>
-    <circle cx="484" cy="408" r="4" fill="#8DBF6A"/>
-    <circle class="pulse" cx="484" cy="408" r="4" fill="none" stroke="#8DBF6A" stroke-width="1"/>
-    <text x="498" y="412" fill="#8DBF6A" font-size="13">open — collaboration &amp; hard problems</text>
-  </g>
+<svg viewBox="0 0 880 330" xmlns="http://www.w3.org/2000/svg">
+  <defs><style>
+    .mono { font-family: Consolas, 'SF Mono', Menlo, monospace; }
+    .sans { font-family: 'Segoe UI', system-ui, -apple-system, Helvetica, Arial, sans-serif; }
+    .row { opacity: 0; animation: row 14s ease infinite; }
+    @keyframes row { 0% { opacity: 0; } 3% { opacity: 1; } 95% { opacity: 1; } 99%,100% { opacity: 0; } }
+  </style></defs>
+  <rect x="1" y="1" width="878" height="328" rx="14" fill="#12110F" stroke="#2B2925" stroke-width="1.5"/>
+  <rect x="24" y="24" width="832" height="282" rx="6" fill="none" stroke="#3B3833"/>
+  <circle cx="40" cy="40" r="6" fill="#1B1A17" stroke="#3B3833"/><path d="M 36.5 41.5 L 43.5 38.5" stroke="#6B665C" stroke-width="1.4"/><circle cx="840" cy="40" r="6" fill="#1B1A17" stroke="#3B3833"/><path d="M 836.5 41.5 L 843.5 38.5" stroke="#6B665C" stroke-width="1.4"/><circle cx="40" cy="290" r="6" fill="#1B1A17" stroke="#3B3833"/><path d="M 36.5 291.5 L 43.5 288.5" stroke="#6B665C" stroke-width="1.4"/><circle cx="840" cy="290" r="6" fill="#1B1A17" stroke="#3B3833"/><path d="M 836.5 291.5 L 843.5 288.5" stroke="#6B665C" stroke-width="1.4"/>
+  <text x="56" y="52" class="mono" font-size="11" letter-spacing="4" fill="#8A8478">DATASHEET</text>
+  <text x="56" y="74" class="sans" font-size="18" font-weight="700" fill="#EAE4D6">Divyanshu Singh</text>
+  <text x="824" y="52" text-anchor="end" class="mono" font-size="10" fill="#8A8478">model DS-1121 · rev 5.0</text>
+  <text x="824" y="72" text-anchor="end" class="mono" font-size="10" fill="#6B665C">s/n 2023-0803 · made in india</text>
+  <path d="M 56 84 H 824" stroke="#3B3833"/>
+  <g class="row" style="animation-delay:0.15s"><text x="56" y="104" class="mono" font-size="9" letter-spacing="2" fill="#6B665C">ROLE</text><text x="56" y="123" class="mono" font-size="13" fill="#EAE4D6">ai/ml engineer @ tcs</text></g><g class="row" style="animation-delay:0.27s"><text x="456" y="104" class="mono" font-size="9" letter-spacing="2" fill="#6B665C">VENTURE</text><text x="456" y="123" class="mono" font-size="13" fill="#EAE4D6">founder, deckkies.com</text></g><g class="row" style="animation-delay:0.39s"><text x="56" y="150" class="mono" font-size="9" letter-spacing="2" fill="#6B665C">CURRENT BUILD</text><text x="56" y="169" class="mono" font-size="13" fill="#EAE4D6">deckkies: coach assist, deck wizard</text></g><g class="row" style="animation-delay:0.51s"><text x="456" y="150" class="mono" font-size="9" letter-spacing="2" fill="#6B665C">NEXT</text><text x="456" y="169" class="mono" font-size="13" fill="#EAE4D6">mensia on google play</text></g><g class="row" style="animation-delay:0.63s"><text x="56" y="196" class="mono" font-size="9" letter-spacing="2" fill="#6B665C">CORE STACK</text><text x="56" y="215" class="mono" font-size="13" fill="#EAE4D6">python · typescript · node · java</text></g><g class="row" style="animation-delay:0.75s"><text x="456" y="196" class="mono" font-size="9" letter-spacing="2" fill="#6B665C">SHIPS TO</text><text x="456" y="215" class="mono" font-size="13" fill="#EAE4D6">vercel · aws · docker · expo</text></g><g class="row" style="animation-delay:0.87s"><text x="56" y="242" class="mono" font-size="9" letter-spacing="2" fill="#6B665C">LOCALE</text><text x="56" y="261" class="mono" font-size="13" fill="#EAE4D6">hyderabad, in · utc+05:30</text></g><g class="row" style="animation-delay:0.99s"><text x="456" y="242" class="mono" font-size="9" letter-spacing="2" fill="#6B665C">AVAILABILITY</text><text x="456" y="261" class="mono" font-size="13" fill="#8DBF6A">open: collaboration, hard problems</text></g>
+  <rect x="56" y="280" width="10" height="10" fill="#FF5F1F"/>
+  <text x="74" y="289" class="mono" font-size="9.5" fill="#6B665C">facts only. no self-rated skill bars on this unit.</text>
 </svg>
