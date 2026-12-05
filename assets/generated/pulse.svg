@@ -7,7 +7,7 @@
   </style></defs>
   <rect x="1" y="1" width="878" height="238" rx="14" fill="#12110F" stroke="#2B2925" stroke-width="1.5"/>
   <text x="36" y="42" class="mono" font-size="11" letter-spacing="4" fill="#8A8478">CONTRIBUTION PULSE — WEEKLY, PAST YEAR</text>
-  <text x="844" y="42" text-anchor="end" class="mono" font-size="10" fill="#8A8478">peak <tspan fill="#FF5F1F">37</tspan> in the week of 19 jul</text>
+  <text x="844" y="42" text-anchor="end" class="mono" font-size="10" fill="#8A8478">peak <tspan fill="#FF5F1F">74</tspan> in the week of 19 jul</text>
   <path d="M 36 56 H 844" stroke="#2B2925"/>
   <rect class="pb" style="animation-delay:0.000s" x="56.0" y="189" width="11.9" height="1" fill="#EAE4D6" fill-opacity="0.12"/>
   <rect class="pb" style="animation-delay:0.025s" x="70.9" y="189" width="11.9" height="1" fill="#EAE4D6" fill-opacity="0.12"/>
@@ -23,25 +23,25 @@
   <rect class="pb" style="animation-delay:0.275s" x="219.5" y="189" width="11.9" height="1" fill="#EAE4D6" fill-opacity="0.12"/>
   <rect class="pb" style="animation-delay:0.300s" x="234.4" y="189" width="11.9" height="1" fill="#EAE4D6" fill-opacity="0.12"/>
   <rect class="pb" style="animation-delay:0.325s" x="249.3" y="189" width="11.9" height="1" fill="#EAE4D6" fill-opacity="0.12"/>
-  <rect class="pb" style="animation-delay:0.350s" x="264.2" y="80" width="11.9" height="110" fill="#EAE4D6" fill-opacity="0.42"/>
-  <rect class="pb" style="animation-delay:0.375s" x="279.0" y="130" width="11.9" height="60" fill="#EAE4D6" fill-opacity="0.42"/>
-  <rect class="pb" style="animation-delay:0.400s" x="293.9" y="168" width="11.9" height="22" fill="#EAE4D6" fill-opacity="0.42"/>
-  <rect class="pb" style="animation-delay:0.425s" x="308.8" y="162" width="11.9" height="28" fill="#EAE4D6" fill-opacity="0.42"/>
-  <rect class="pb" style="animation-delay:0.450s" x="323.6" y="127" width="11.9" height="63" fill="#EAE4D6" fill-opacity="0.42"/>
+  <rect class="pb" style="animation-delay:0.350s" x="264.2" y="112" width="11.9" height="78" fill="#EAE4D6" fill-opacity="0.42"/>
+  <rect class="pb" style="animation-delay:0.375s" x="279.0" y="154" width="11.9" height="36" fill="#EAE4D6" fill-opacity="0.42"/>
+  <rect class="pb" style="animation-delay:0.400s" x="293.9" y="176" width="11.9" height="14" fill="#EAE4D6" fill-opacity="0.42"/>
+  <rect class="pb" style="animation-delay:0.425s" x="308.8" y="174" width="11.9" height="16" fill="#EAE4D6" fill-opacity="0.42"/>
+  <rect class="pb" style="animation-delay:0.450s" x="323.6" y="129" width="11.9" height="61" fill="#EAE4D6" fill-opacity="0.42"/>
   <rect class="pb" style="animation-delay:0.475s" x="338.5" y="189" width="11.9" height="1" fill="#EAE4D6" fill-opacity="0.12"/>
   <rect class="pb" style="animation-delay:0.500s" x="353.4" y="189" width="11.9" height="1" fill="#EAE4D6" fill-opacity="0.12"/>
   <rect class="pb" style="animation-delay:0.525s" x="368.2" y="189" width="11.9" height="1" fill="#EAE4D6" fill-opacity="0.12"/>
   <rect class="pb" style="animation-delay:0.550s" x="383.1" y="189" width="11.9" height="1" fill="#EAE4D6" fill-opacity="0.12"/>
   <rect class="pb" style="animation-delay:0.575s" x="398.0" y="189" width="11.9" height="1" fill="#EAE4D6" fill-opacity="0.12"/>
   <rect class="pb" style="animation-delay:0.600s" x="412.8" y="189" width="11.9" height="1" fill="#EAE4D6" fill-opacity="0.12"/>
-  <rect class="pb" style="animation-delay:0.625s" x="427.7" y="181" width="11.9" height="9" fill="#EAE4D6" fill-opacity="0.42"/>
+  <rect class="pb" style="animation-delay:0.625s" x="427.7" y="185" width="11.9" height="5" fill="#EAE4D6" fill-opacity="0.42"/>
   <rect class="pb" style="animation-delay:0.650s" x="442.6" y="189" width="11.9" height="1" fill="#EAE4D6" fill-opacity="0.12"/>
-  <rect class="pb" style="animation-delay:0.675s" x="457.4" y="168" width="11.9" height="22" fill="#EAE4D6" fill-opacity="0.42"/>
+  <rect class="pb" style="animation-delay:0.675s" x="457.4" y="179" width="11.9" height="11" fill="#EAE4D6" fill-opacity="0.42"/>
   <rect class="pb" style="animation-delay:0.700s" x="472.3" y="189" width="11.9" height="1" fill="#EAE4D6" fill-opacity="0.12"/>
   <rect class="pb" style="animation-delay:0.725s" x="487.2" y="187" width="11.9" height="3" fill="#EAE4D6" fill-opacity="0.42"/>
   <rect class="pb" style="animation-delay:0.750s" x="502.0" y="187" width="11.9" height="3" fill="#EAE4D6" fill-opacity="0.42"/>
   <rect class="pb" style="animation-delay:0.775s" x="516.9" y="187" width="11.9" height="3" fill="#EAE4D6" fill-opacity="0.42"/>
-  <rect class="pb" style="animation-delay:0.800s" x="531.8" y="90" width="11.9" height="100" fill="#EAE4D6" fill-opacity="0.42"/>
+  <rect class="pb" style="animation-delay:0.800s" x="531.8" y="91" width="11.9" height="99" fill="#EAE4D6" fill-opacity="0.42"/>
   <rect class="pb" style="animation-delay:0.825s" x="546.6" y="74" width="11.9" height="116" fill="#FF5F1F" fill-opacity="1"/>
   <rect class="pb" style="animation-delay:0.850s" x="561.5" y="124" width="11.9" height="66" fill="#EAE4D6" fill-opacity="0.42"/>
   <rect class="pb" style="animation-delay:0.875s" x="576.4" y="184" width="11.9" height="6" fill="#EAE4D6" fill-opacity="0.42"/>
@@ -59,12 +59,12 @@
   <rect class="pb" style="animation-delay:1.175s" x="754.8" y="189" width="11.9" height="1" fill="#EAE4D6" fill-opacity="0.12"/>
   <rect class="pb" style="animation-delay:1.200s" x="769.7" y="189" width="11.9" height="1" fill="#EAE4D6" fill-opacity="0.12"/>
   <rect class="pb" style="animation-delay:1.225s" x="784.5" y="189" width="11.9" height="1" fill="#EAE4D6" fill-opacity="0.12"/>
-  <rect class="pb" style="animation-delay:1.250s" x="799.4" y="177" width="11.9" height="13" fill="#EAE4D6" fill-opacity="0.42"/>
+  <rect class="pb" style="animation-delay:1.250s" x="799.4" y="179" width="11.9" height="11" fill="#EAE4D6" fill-opacity="0.42"/>
   <rect class="pb" style="animation-delay:1.275s" x="814.3" y="189" width="11.9" height="1" fill="#EAE4D6" fill-opacity="0.12"/>
-  <rect class="pb" style="animation-delay:1.300s" x="829.1" y="112" width="11.9" height="78" fill="#FF5F1F" fill-opacity="1"/>
-  <path d="M 56 176.7 H 844" stroke="#8A8478" stroke-dasharray="3 4"/>
-  <text x="50" y="179.7" text-anchor="end" class="mono" font-size="8.5" fill="#8A8478">avg</text>
+  <rect class="pb" style="animation-delay:1.300s" x="829.1" y="138" width="11.9" height="52" fill="#FF5F1F" fill-opacity="1"/>
+  <path d="M 56 179.1 H 844" stroke="#8A8478" stroke-dasharray="3 4"/>
+  <text x="50" y="182.1" text-anchor="end" class="mono" font-size="8.5" fill="#8A8478">avg</text>
   <path d="M 56 190.5 H 844" stroke="#3B3833"/>
   <text x="70.9" y="208" class="mono" font-size="9" fill="#6B665C">dec</text><text x="130.3" y="208" class="mono" font-size="9" fill="#6B665C">jan</text><text x="189.8" y="208" class="mono" font-size="9" fill="#6B665C">feb</text><text x="249.3" y="208" class="mono" font-size="9" fill="#6B665C">mar</text><text x="323.6" y="208" class="mono" font-size="9" fill="#6B665C">apr</text><text x="383.1" y="208" class="mono" font-size="9" fill="#6B665C">may</text><text x="457.4" y="208" class="mono" font-size="9" fill="#6B665C">jun</text><text x="516.9" y="208" class="mono" font-size="9" fill="#6B665C">jul</text><text x="576.4" y="208" class="mono" font-size="9" fill="#6B665C">aug</text><text x="650.7" y="208" class="mono" font-size="9" fill="#6B665C">sep</text><text x="710.2" y="208" class="mono" font-size="9" fill="#6B665C">oct</text><text x="769.7" y="208" class="mono" font-size="9" fill="#6B665C">nov</text>
-  <text x="36" y="226" class="mono" font-size="9.5" fill="#6B665C">224 contributions · 4.2 a week on average · orange: peak week and this week</text>
+  <text x="36" y="226" class="mono" font-size="9.5" fill="#6B665C">368 contributions · 6.9 a week on average · orange: peak week and this week</text>
 </svg>
