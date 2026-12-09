@@ -58,7 +58,7 @@
   <text x="420" y="140" text-anchor="middle" class="mono" font-size="56" font-weight="bold" fill="#F5F0E6">747</text>
   <text x="420" y="166" text-anchor="middle" class="mono" font-size="11" letter-spacing="3" fill="#8A8478">PROBLEMS SOLVED — ALL TIME</text>
   <text x="420" y="194" text-anchor="middle" class="mono" font-size="12">
-    <tspan fill="#EAE4D6">global rank #86,293</tspan><tspan fill="#6B665C">&#160;&#160;·&#160;&#160;</tspan><tspan fill="#B3AD9F">armory of 4,137</tspan>
+    <tspan fill="#EAE4D6">global rank #86,347</tspan><tspan fill="#6B665C">&#160;&#160;·&#160;&#160;</tspan><tspan fill="#B3AD9F">armory of 4,138</tspan>
   </text>
 
   <!-- difficulty bars -->
@@ -76,6 +76,6 @@
   <text x="560" y="222" class="mono" font-size="12" fill="#B3AD9F">hard</text>
   <rect x="560" y="234" width="250" height="7" rx="3.5" fill="#1B1A17" stroke="#2B2925" stroke-width="1"/>
   <rect class="heat h3" x="560" y="234" width="61" height="7" rx="3.5" fill="#EAE4D6" opacity=".9"/>
-  <text x="844" y="222" text-anchor="end" class="mono" font-size="13" fill="#F5F0E6">95<tspan fill="#6B665C" font-size="10"> / 998</tspan></text>
+  <text x="844" y="222" text-anchor="end" class="mono" font-size="13" fill="#F5F0E6">95<tspan fill="#6B665C" font-size="10"> / 999</tspan></text>
   <text x="560" y="262" class="mono" font-size="10" fill="#6B665C">bars scaled to strongest difficulty · counts are live</text>
 </svg>
